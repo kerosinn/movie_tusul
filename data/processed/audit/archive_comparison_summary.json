@@ -1,0 +1,11 @@
+{
+  "candidates": 133,
+  "status": {
+    "new_source_record_not_matched_by_title": 129,
+    "multipart_or_aggregate_review": 1,
+    "identity_review_similar_title": 3
+  },
+  "with_explicit_plot": 124,
+  "plots_80plus": 122,
+  "note": "Not automatically inserted into the canonical catalogue; alternate names and multipart works require review."
+}

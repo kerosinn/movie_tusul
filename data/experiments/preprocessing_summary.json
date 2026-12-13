@@ -1,0 +1,15 @@
+{
+  "source_sha256": "553849f356fe92b1acbc798718684581d01cdfa54f22880af0189c936510c7d7",
+  "input_rows": 4512,
+  "retrieval_rows": 3734,
+  "groups": {
+    "foreign": 2619,
+    "mongolian": 829,
+    "unknown": 286
+  },
+  "missing_genres": 572,
+  "exclusions": {
+    "Текст хайлтаас түр хассан": 778
+  },
+  "corpus_sha256": "a87dba76990323bff3cc5f5428edf36ff4703023aad2f6ef6ef6ba6e8b931c08"
+}

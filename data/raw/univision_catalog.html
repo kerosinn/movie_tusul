@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html ng-app="univisionPersona" ng-strict-di>
+<head>
+	<meta charset="utf-8">
+  <meta name="description" content="Айл өрх бүрт дэлхийн шилдэг контентыг гэрлийн хурдаар түгээнэ">
+  <meta name="keywords" content="Юнивишн,Univision,Юнивижн,Түрүүлж алхана,IPTV,Хурд,Ухраах зогсоох,Гурвалсан үйлчилгээ,Интернет,Интернэт,кино,кино багц,суваг,Digital Provider,Mongolian broadband,Mongolian iptv,Mongolian internet provider">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge;" />
+	<title>Univision</title>
+	<link rel="icon" href="https://www.unitel.mn/img/favicon1.png" type="images/png">
+  <base href="/">
+  <style>
+    #snowflakeContainer {
+        position: absolute;
+        left: 0px;
+        top: 0px;
+    }
+    .snowflake {
+        padding-left: 15px;
+        font-family: Cambria, Georgia, serif;
+        font-size: 20px;
+        line-height: 24px;
+        position: fixed;
+        color: #FFFFFF;
+        user-select: none;
+        z-index: 1000;
+        display:none;
+    }
+    .snowflake:hover {
+        cursor: default;
+    }
+  </style>
+  <link href="/css/vendor.5f119434816c37238ab9.css" rel="stylesheet"><link href="/css/app.5f119434816c37238ab9.css" rel="stylesheet"></head>
+<body ng-controller="mainCtrl" ng-class="bgClass" id="body">
+  <div class="off-canvas-wrapper " style="height: 100%;">
+    <div class="off-canvas-wrapper-inner" >
+
+      <div class="off-canvas position-right">
+        <!-- end menu orj irne -->
+        <ul class="horizontal menu">
+          <li><a class="" href="https://www.unitel.mn">Юнител</a></li>
+          <li><a class="active" >Юнивишн</a></li>
+          <li><a class="" href="https://www.unitel.mn/business" >Байгууллага</a></li>
+          <li><a class="notranslate" href="https://www.unitel.mn/unitel/upoint">U-Point</a></li>
+          <!-- <li><a href="https://www.unitel.mn/expat" class="notranslate">Expat</a></li> -->
+
+          <!-- CSS ХАРАХ -->
+        </ul>
+        <ul class="mobile-ofc vertical menu offcanvas-menu-dest" >
+          <li><a href="">БҮТЭЭГДЭХҮҮН</a>
+              <ul class="nested vertical menu">
+                <li><a href="product/triple">Гурвалсан үйлчилгээ</a></li>
+                <!-- <li><a href="product/triple?type=singlenet">Дан IPTV</a></li> -->
+                <!-- <li><a href="product/triple?type=singletv">Дан Интернэт</a></li>/ -->
+                <li><a href="single">Дан үйлчилгээ </a></li>
+                <li><a href="vaslist">Нэмэлт үйлчилгээ</a></li>
+              </ul>
+          </li>
+          <li><a href="store">КОНТЕНТ</a>
+            <ul class="nested vertical menu">
+              <li><a href="movie-san">Видео сан</a></li>
+              <li><a href="movie-package">Кино багц</a></li>
+            </ul>
+          </li>
+          <li><a href="">СУВАГ</a>
+              <ul class="nested vertical menu">
+                <li><a href="channel/main">Онцлох суваг</a></li>
+                <li><a href="channel/main?type=pop">Үндсэн суваг</a></li>
+                <li><a href="channel/main?type=sub">Нэмэлт суваг</a></li>
+              </ul>
+          </li>
+          <li>
+            <a href="store">ТӨХӨӨРӨМЖ</a>
+          </li>
+          <li><a href="promotion">УРАМШУУЛАЛ</a></li>
+          <li><a href="https://help.univision.mn/univision">ТУСЛАМЖ</a></li>
+          <!--      <li><a log-me-out>Гарах</a></li> -->
+          </ul>
+      </div>
+      <div class="off-canvas-content" data-off-canvas-content>
+        <div id="snowflakeContainer">
+            <p class="snowflake">❅</p>
+        </div>
+        <uvheader current-user="currentUser" current-class="headerClass"></uvheader>
+          <!-- <breadcrumbs></breadcrumbs> -->
+          <ng-view></ng-view>            
+          <uvfooter></uvfooter> 
+      </div>
+    </div>
+  </div>
+<!-- uside-social link -->
+<back-to-top/>
+  <div class="social-container at-content">
+    <ul>
+        <li class="search {{checked}}" ng-show="currentPath == '/movie-san' || currentPath == '/movie-package' || searchType == 'searcht' || searchType == 'searchs'">
+
+         <form ng-submit="search(req)" name="formSearch">
+          <!-- <input type="checkbox" id="toggle-1" ng-checked="{{checked}}"> -->
+        
+          <label ng-click="myFunc1()" for="toggle-1" class="check-label" ></label>
+          <div class="search-field">
+            <input type="text" name="search" ng-model="req.search" ng-keyup="$event.keyCode == 13 ? myFunc() : null">
+          </div>
+         </form>
+      </li>
+      <li class="facebook hide-for-small-only"><a ng-href="//facebook.com/UnivisionMN" target="_blank"></a></li>
+      <li class="twitter hide-for-small-only"><a ng-href="//twitter.com/univisionmn" target="_blank"></a></li>
+      <li class="youtube hide-for-small-only"><a ng-href="//youtube.com/user/UnivisionMon" target="_blank"></a></li>
+      <!-- <li class="messenger"><a ng-href="http://m.me/UnivisionMN" target="_blank"></a></li> -->
+    </ul>
+  </div>
+  <div class="fb-customerchat"     
+    logged_in_greeting="Сайн байна уу? Танд юугаар туслах вэ?"
+    logged_out_greeting="Сайн байна уу? Танд юугаар туслах вэ?"
+    greeting_dialog_display="show"
+    page_id="146686400039">
+  </div>
+  <!-- <uvchat class="closed" current-user="currentUser"></uvchat> -->
+  <script src="//www.unitel.mn/js/vendor/socket.io-1.4.8.js"></script>
+  <script src="//www.unitel.mn/js/hls.js"></script>
+  <script src="//www.unitel.mn/js/vendor/fallingsnow.js"></script> 
+  <script src="https://content.jwplatform.com/libraries/i511f6Xb.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.worker.min.js"></script>
+  <script>
+  window.fbAsyncInit = function() {
+    FB.init({
+      appId            : '296668434156614',
+      autoLogAppEvents : true,
+      xfbml            : true,
+      version          : 'v2.12'
+    });
+  };
+
+  (function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "https://connect.facebook.net/en_US/sdk/xfbml.customerchat.js";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));
+ </script>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5T6DSWX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5T6DSWX');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Hotjar Tracking Code for https://www.univision.mn/ -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:1655509,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    (function (u,n,i,t,e,l) {
+  u.icu =
+    u.icu ||
+    function () {
+      (u.icu.q = u.icu.q || []).push(arguments);
+    };
+  u.icuSettings = {
+    icuid: '',
+    icuv: 1,
+    em: 0,
+    ut: 0,
+  };
+  e = n.getElementsByTagName('head')[0];
+  l = n.createElement('script');
+  l.async = 1;
+  l.type = 'module';
+  l.id = 'widget-unitel';
+  l.src = i + u.icuSettings.icuid + t;
+  e.appendChild(l);
+})(window, document, 'https://widget-back-yzsvpomlwa-df.a.run.app/main', '.js');
+</script>
+<script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({ pageLanguage: 'mn' }, 'univision_translate');
+      // includedLanguages:'df,en,fr,mn,zh-CN'
+    } 
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+
+</script>
+<script type="text/javascript" src="/js/polyfills.5f119434816c37238ab9.js"></script><script type="text/javascript" src="/js/vendor.5f119434816c37238ab9.js"></script><script type="text/javascript" src="/js/app.5f119434816c37238ab9.js"></script></body>
+</html>
+

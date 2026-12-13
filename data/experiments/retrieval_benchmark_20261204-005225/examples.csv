@@ -1,0 +1,161 @@
+﻿method,split,query_id,query,rank,movie_id,title,relevance
+e5_base,train,catalog_01,Инээд хүргэх хайр дурлалын кино,1,kinosan:2611,Хайр өөрөө,1
+e5_base,train,catalog_01,Инээд хүргэх хайр дурлалын кино,2,looktv:441509,Хайр бол Амьдрал,2
+e5_base,train,catalog_01,Инээд хүргэх хайр дурлалын кино,3,kinosan:258,2 хоёрын 5,1
+e5_base,train,catalog_01,Инээд хүргэх хайр дурлалын кино,4,kinosan:1618,Schau mich nicht so an,1
+e5_base,train,catalog_01,Инээд хүргэх хайр дурлалын кино,5,kinosan:2011,Томоож,2
+e5_base,train,catalog_02,Гэр бүлээрээ үзэх инээдмийн кино,1,looktv:311618,A Minecraft Movie,2
+e5_base,train,catalog_02,Гэр бүлээрээ үзэх инээдмийн кино,2,looktv:69616,Bébé's Kids,2
+e5_base,train,catalog_02,Гэр бүлээрээ үзэх инээдмийн кино,3,looktv:339496,Vacances forcées,1
+e5_base,train,catalog_02,Гэр бүлээрээ үзэх инээдмийн кино,4,looktv:196796,Unsung Hero,1
+e5_base,train,catalog_02,Гэр бүлээрээ үзэх инээдмийн кино,5,looktv:481597,Scary Movie 5,1
+e5_base,train,catalog_03,Үйл явдал хурдан өрнөх тулаант адал явдал,1,looktv:59633,The Happening,1
+e5_base,train,catalog_03,Үйл явдал хурдан өрнөх тулаант адал явдал,2,looktv:174909,A Troll in Central Park,1
+e5_base,train,catalog_03,Үйл явдал хурдан өрнөх тулаант адал явдал,3,looktv:323822,Fast & Furious Presents: Hobbs & Shaw,2
+e5_base,train,catalog_03,Үйл явдал хурдан өрнөх тулаант адал явдал,4,kinosan:2964,Тэг Цэг Үйлдэл,0
+e5_base,train,catalog_03,Үйл явдал хурдан өрнөх тулаант адал явдал,5,looktv:523803,F9 The Fast Saga,2
+e5_base,train,catalog_04,Шидэт ертөнцөөр аялах фантази адал явдал,1,kinosan:2974,Ирээдүйгээс ирсэн зочид,2
+e5_base,train,catalog_04,Шидэт ертөнцөөр аялах фантази адал явдал,2,looktv:350396,Waking Life,1
+e5_base,train,catalog_04,Шидэт ертөнцөөр аялах фантази адал явдал,3,looktv:69329,National Lampoon's Vacation,1
+e5_base,train,catalog_04,Шидэт ертөнцөөр аялах фантази адал явдал,4,looktv:298996,Apocalypto,1
+e5_base,train,catalog_04,Шидэт ертөнцөөр аялах фантази адал явдал,5,looktv:188999,Mad Max: Fury Road,1
+e5_base,train,catalog_05,Айдас төрүүлэх нууцлаг үйл явдалтай кино,1,kinosan:280,03:30,1
+e5_base,train,catalog_05,Айдас төрүүлэх нууцлаг үйл явдалтай кино,2,looktv:319499,Scary Movie,1
+e5_base,train,catalog_05,Айдас төрүүлэх нууцлаг үйл явдалтай кино,3,looktv:487801,Burn After Reading,0
+e5_base,train,catalog_05,Айдас төрүүлэх нууцлаг үйл явдалтай кино,4,looktv:481597,Scary Movie 5,1
+e5_base,train,catalog_05,Айдас төрүүлэх нууцлаг үйл явдалтай кино,5,looktv:487400,Scary Movie,1
+e5_base,train,catalog_06,Дайны үеийн драм үзмээр байна,1,looktv:173778,In a Valley of Violence,1
+e5_base,train,catalog_06,Дайны үеийн драм үзмээр байна,2,looktv:174554,Thank You for Your Service,1
+e5_base,train,catalog_06,Дайны үеийн драм үзмээр байна,3,looktv:289596,Testament Of Youth,1
+e5_base,train,catalog_06,Дайны үеийн драм үзмээр байна,4,looktv:67167,Courage Under Fire,1
+e5_base,train,catalog_06,Дайны үеийн драм үзмээр байна,5,looktv:385913,Blast from the Past,1
+e5_base,train,catalog_07,Бодит хүний амьдралыг харуулсан намтарчилсан драм,1,kinosan:1776,Амьдралоги,0
+e5_base,train,catalog_07,Бодит хүний амьдралыг харуулсан намтарчилсан драм,2,kinosan:260,Уулын төмөр,1
+e5_base,train,catalog_07,Бодит хүний амьдралыг харуулсан намтарчилсан драм,3,kinosan:2221,Хөхөө,1
+e5_base,train,catalog_07,Бодит хүний амьдралыг харуулсан намтарчилсан драм,4,looktv:350396,Waking Life,1
+e5_base,train,catalog_07,Бодит хүний амьдралыг харуулсан намтарчилсан драм,5,looktv:482696,Life is Life,1
+e5_base,train,catalog_08,Дуу хөгжим голлодог хөгжилтэй инээдмийн кино,1,looktv:175039,The Emoji Movie,1
+e5_base,train,catalog_08,Дуу хөгжим голлодог хөгжилтэй инээдмийн кино,2,looktv:174918,A Cinderella Story: If the Shoe Fits,2
+e5_base,train,catalog_08,Дуу хөгжим голлодог хөгжилтэй инээдмийн кино,3,kinosan:258,2 хоёрын 5,1
+e5_base,train,catalog_08,Дуу хөгжим голлодог хөгжилтэй инээдмийн кино,4,looktv:487400,Scary Movie,1
+e5_base,train,catalog_08,Дуу хөгжим голлодог хөгжилтэй инээдмийн кино,5,kinosan:2562,Од ба гэгээ,1
+e5_base,train,catalog_09,Сэтгэл хөдөлгөм романтик драм,1,looktv:455496,The Drama,2
+e5_base,train,catalog_09,Сэтгэл хөдөлгөм романтик драм,2,looktv:142076,Empire of Light,2
+e5_base,train,catalog_09,Сэтгэл хөдөлгөм романтик драм,3,kinosan:2611,Хайр өөрөө,2
+e5_base,train,catalog_09,Сэтгэл хөдөлгөм романтик драм,4,looktv:370241,Regretting You,2
+e5_base,train,catalog_09,Сэтгэл хөдөлгөм романтик драм,5,looktv:81106,Phantom Thread,2
+e5_base,train,catalog_10,Сансар технологийн шинжлэх ухааны зөгнөлт адал явдал,1,looktv:434596,Transcendence,1
+e5_base,train,catalog_10,Сансар технологийн шинжлэх ухааны зөгнөлт адал явдал,2,looktv:173525,Geostorm,1
+e5_base,train,catalog_10,Сансар технологийн шинжлэх ухааны зөгнөлт адал явдал,3,looktv:155634,Armageddon,2
+e5_base,train,catalog_10,Сансар технологийн шинжлэх ухааны зөгнөлт адал явдал,4,looktv:57478,Sunshine,1
+e5_base,train,catalog_10,Сансар технологийн шинжлэх ухааны зөгнөлт адал явдал,5,looktv:69568,The Core,2
+e5_base,train,catalog_11,Хүүхэлдэйн хэлбэртэй инээдмийн кино үзмээр байна,1,looktv:69616,Bébé's Kids,1
+e5_base,train,catalog_11,Хүүхэлдэйн хэлбэртэй инээдмийн кино үзмээр байна,2,looktv:57835,Дэгдээхий нас,1
+e5_base,train,catalog_11,Хүүхэлдэйн хэлбэртэй инээдмийн кино үзмээр байна,3,kinosan:1618,Schau mich nicht so an,0
+e5_base,train,catalog_11,Хүүхэлдэйн хэлбэртэй инээдмийн кино үзмээр байна,4,looktv:311618,A Minecraft Movie,1
+e5_base,train,catalog_11,Хүүхэлдэйн хэлбэртэй инээдмийн кино үзмээр байна,5,looktv:174919,A Cinderella Story: Once Upon a Song,1
+e5_base,train,catalog_12,Сэтгэл түгшээсэн нууцлаг триллер,1,looktv:419799,Rabbit Trap,2
+e5_base,train,catalog_12,Сэтгэл түгшээсэн нууцлаг триллер,2,looktv:482398,Perfume,0
+e5_base,train,catalog_12,Сэтгэл түгшээсэн нууцлаг триллер,3,kinosan:2789,Харанхуйн нууц,1
+e5_base,train,catalog_12,Сэтгэл түгшээсэн нууцлаг триллер,4,looktv:300436,Passengers 2008,2
+e5_base,train,catalog_12,Сэтгэл түгшээсэн нууцлаг триллер,5,looktv:514099,Vicious,1
+e5_base,validation,catalog_13,"Тулаантай, бас хөгжилтэй инээдмийн кино",1,looktv:487400,Scary Movie,1
+e5_base,validation,catalog_13,"Тулаантай, бас хөгжилтэй инээдмийн кино",2,kinosan:2611,Хайр өөрөө,0
+e5_base,validation,catalog_13,"Тулаантай, бас хөгжилтэй инээдмийн кино",3,kinosan:2011,Томоож,1
+e5_base,validation,catalog_13,"Тулаантай, бас хөгжилтэй инээдмийн кино",4,looktv:173741,Death at a Funeral,1
+e5_base,validation,catalog_13,"Тулаантай, бас хөгжилтэй инээдмийн кино",5,looktv:175039,The Emoji Movie,1
+e5_base,validation,catalog_14,Гэр бүлд зориулсан шидэт ертөнцтэй фантази,1,looktv:128977,Encanto,2
+e5_base,validation,catalog_14,Гэр бүлд зориулсан шидэт ертөнцтэй фантази,2,looktv:69710,Heaven Is For Real,1
+e5_base,validation,catalog_14,Гэр бүлд зориулсан шидэт ертөнцтэй фантази,3,looktv:339496,Vacances forcées,0
+e5_base,validation,catalog_14,Гэр бүлд зориулсан шидэт ертөнцтэй фантази,4,looktv:138173,Ant-Man and the Wasp: Quantumania,0
+e5_base,validation,catalog_14,Гэр бүлд зориулсан шидэт ертөнцтэй фантази,5,looktv:323851,You Gotta Believe,1
+e5_base,validation,catalog_15,Технологи болон айдас хосолсон шинжлэх ухааны кино,1,kinosan:280,03:30,1
+e5_base,validation,catalog_15,Технологи болон айдас хосолсон шинжлэх ухааны кино,2,looktv:434596,Transcendence,1
+e5_base,validation,catalog_15,Технологи болон айдас хосолсон шинжлэх ухааны кино,3,looktv:240996,Afraid,2
+e5_base,validation,catalog_15,Технологи болон айдас хосолсон шинжлэх ухааны кино,4,looktv:69568,The Core,1
+e5_base,validation,catalog_15,Технологи болон айдас хосолсон шинжлэх ухааны кино,5,looktv:388500,I am Legend,2
+e5_base,validation,catalog_16,Түүхэн цаг үеийг харуулсан адал явдал,1,looktv:59666,V for Vendetta,0
+e5_base,validation,catalog_16,Түүхэн цаг үеийг харуулсан адал явдал,2,kinosan:1312,Мөнх тэнгэрийн хүчин дор,1
+e5_base,validation,catalog_16,Түүхэн цаг үеийг харуулсан адал явдал,3,looktv:445101,Rise of the Conqueror,2
+e5_base,validation,catalog_16,Түүхэн цаг үеийг харуулсан адал явдал,4,kinosan:2974,Ирээдүйгээс ирсэн зочид,1
+e5_base,validation,catalog_16,Түүхэн цаг үеийг харуулсан адал явдал,5,looktv:419733,The History of Sound,1
+e5_base,validation,catalog_17,"Хөгжмийн тайз, тоглолтын тухай драм",1,looktv:142076,Empire of Light,1
+e5_base,validation,catalog_17,"Хөгжмийн тайз, тоглолтын тухай драм",2,looktv:174552,Queen of Katwe,1
+e5_base,validation,catalog_17,"Хөгжмийн тайз, тоглолтын тухай драм",3,looktv:69631,For Love of the Game,1
+e5_base,validation,catalog_17,"Хөгжмийн тайз, тоглолтын тухай драм",4,looktv:351807,Postcards From The Edge,1
+e5_base,validation,catalog_17,"Хөгжмийн тайз, тоглолтын тухай драм",5,looktv:194097,The Song of Names,2
+e5_base,validation,catalog_18,Гэмт хэргийн тухай сэтгэл хөдөлгөм драм,1,looktv:173778,In a Valley of Violence,2
+e5_base,validation,catalog_18,Гэмт хэргийн тухай сэтгэл хөдөлгөм драм,2,looktv:188905,Murder at 1600,2
+e5_base,validation,catalog_18,Гэмт хэргийн тухай сэтгэл хөдөлгөм драм,3,looktv:330198,All The Devils Are Here,2
+e5_base,validation,catalog_18,Гэмт хэргийн тухай сэтгэл хөдөлгөм драм,4,looktv:455496,The Drama,1
+e5_base,validation,catalog_18,Гэмт хэргийн тухай сэтгэл хөдөлгөм драм,5,looktv:134575,High Crimes,2
+e5_base,test,catalog_19,Хүүхдэд зориулсан шидэт хүүхэлдэйн кино,1,looktv:69616,Bébé's Kids,0
+e5_base,test,catalog_19,Хүүхдэд зориулсан шидэт хүүхэлдэйн кино,2,kinosan:1618,Schau mich nicht so an,0
+e5_base,test,catalog_19,Хүүхдэд зориулсан шидэт хүүхэлдэйн кино,3,looktv:57835,Дэгдээхий нас,0
+e5_base,test,catalog_19,Хүүхдэд зориулсан шидэт хүүхэлдэйн кино,4,looktv:69710,Heaven Is For Real,0
+e5_base,test,catalog_19,Хүүхдэд зориулсан шидэт хүүхэлдэйн кино,5,looktv:159598,The Sandlot,0
+e5_base,test,catalog_20,Түүхэн хүмүүсийн бодит амьдралын тухай намтар кино,1,looktv:453997,Үнэ цэн,0
+e5_base,test,catalog_20,Түүхэн хүмүүсийн бодит амьдралын тухай намтар кино,2,looktv:326620,Reality Bites,0
+e5_base,test,catalog_20,Түүхэн хүмүүсийн бодит амьдралын тухай намтар кино,3,looktv:69710,Heaven Is For Real,1
+e5_base,test,catalog_20,Түүхэн хүмүүсийн бодит амьдралын тухай намтар кино,4,kinosan:1776,Амьдралоги,0
+e5_base,test,catalog_20,Түүхэн хүмүүсийн бодит амьдралын тухай намтар кино,5,looktv:350396,Waking Life,0
+e5_base,test,catalog_21,"Нууц хэрэг, гэмт явдалтай кино үзмээр байна",1,looktv:487801,Burn After Reading,1
+e5_base,test,catalog_21,"Нууц хэрэг, гэмт явдалтай кино үзмээр байна",2,looktv:68571,Les Miserables,0
+e5_base,test,catalog_21,"Нууц хэрэг, гэмт явдалтай кино үзмээр байна",3,looktv:134575,High Crimes,2
+e5_base,test,catalog_21,"Нууц хэрэг, гэмт явдалтай кино үзмээр байна",4,kinosan:2857,Аминч,0
+e5_base,test,catalog_21,"Нууц хэрэг, гэмт явдалтай кино үзмээр байна",5,looktv:150051,Shutter,1
+e5_base,test,catalog_22,"Аюул түгшүүртэй, айдас төрүүлэх триллер",1,looktv:316337,Final Destination: Bloodlines,2
+e5_base,test,catalog_22,"Аюул түгшүүртэй, айдас төрүүлэх триллер",2,looktv:378496,Black Phone 2,2
+e5_base,test,catalog_22,"Аюул түгшүүртэй, айдас төрүүлэх триллер",3,kinosan:280,03:30,1
+e5_base,test,catalog_22,"Аюул түгшүүртэй, айдас төрүүлэх триллер",4,looktv:452525,The Strangers: Chapter 3,2
+e5_base,test,catalog_22,"Аюул түгшүүртэй, айдас төрүүлэх триллер",5,looktv:69490,Altered,2
+e5_base,test,catalog_23,Шинжлэх ухааны сэдэвтэй цохилт тулаан ихтэй кино,1,looktv:56821,Hidden Figures,0
+e5_base,test,catalog_23,Шинжлэх ухааны сэдэвтэй цохилт тулаан ихтэй кино,2,looktv:319498,Good Will Hunting,0
+e5_base,test,catalog_23,Шинжлэх ухааны сэдэвтэй цохилт тулаан ихтэй кино,3,looktv:173601,2001: A Space Odyssey,1
+e5_base,test,catalog_23,Шинжлэх ухааны сэдэвтэй цохилт тулаан ихтэй кино,4,looktv:150024,Elemental,0
+e5_base,test,catalog_23,Шинжлэх ухааны сэдэвтэй цохилт тулаан ихтэй кино,5,kinosan:280,03:30,0
+e5_base,test,catalog_24,Спортын тухай сэтгэл хөдөлгөм драм үзмээр байна,1,looktv:323851,You Gotta Believe,2
+e5_base,test,catalog_24,Спортын тухай сэтгэл хөдөлгөм драм үзмээр байна,2,looktv:172268,Next Goal Wins,2
+e5_base,test,catalog_24,Спортын тухай сэтгэл хөдөлгөм драм үзмээр байна,3,looktv:169811,The Hill,2
+e5_base,test,catalog_24,Спортын тухай сэтгэл хөдөлгөм драм үзмээр байна,4,looktv:69696,Happy Gilmore,1
+e5_base,test,catalog_24,Спортын тухай сэтгэл хөдөлгөм драм үзмээр байна,5,looktv:506138,Анал клуб,0
+e5_base,plot_diagnostic,q001,Ахлах сургуулийн хайр дурлалын кино үзмээр байна,1,kinosan:897,Дурлалын магистр,1
+e5_base,plot_diagnostic,q001,Ахлах сургуулийн хайр дурлалын кино үзмээр байна,2,kinosan:262,Хайрыг хайрла,1
+e5_base,plot_diagnostic,q001,Ахлах сургуулийн хайр дурлалын кино үзмээр байна,3,looktv:57555,Tolkien,1
+e5_base,plot_diagnostic,q001,Ахлах сургуулийн хайр дурлалын кино үзмээр байна,4,kinosan:1624,18 нас: Би чамд хайртай,1
+e5_base,plot_diagnostic,q001,Ахлах сургуулийн хайр дурлалын кино үзмээр байна,5,looktv:284872,Easy A,1
+e5_base,plot_diagnostic,q002,ahlah surguuliin hair durlaliin kino uzmeer baina,1,looktv:482398,Perfume,1
+e5_base,plot_diagnostic,q002,ahlah surguuliin hair durlaliin kino uzmeer baina,2,kinosan:1618,Schau mich nicht so an,0
+e5_base,plot_diagnostic,q002,ahlah surguuliin hair durlaliin kino uzmeer baina,3,kinosan:1676,Сайн уу амьдрал минь 2,1
+e5_base,plot_diagnostic,q002,ahlah surguuliin hair durlaliin kino uzmeer baina,4,looktv:218933,Between the Temples,1
+e5_base,plot_diagnostic,q002,ahlah surguuliin hair durlaliin kino uzmeer baina,5,kinosan:2688,Мөнх Тунх 5-р улирал,0
+e5_base,plot_diagnostic,q003,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,1,kinosan:2153,Том амжилт: Том Толгойтын адал явдал 3,2
+e5_base,plot_diagnostic,q003,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,2,looktv:56368,Eddie the Eagle,2
+e5_base,plot_diagnostic,q003,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,3,looktv:172268,Next Goal Wins,2
+e5_base,plot_diagnostic,q003,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,4,kinosan:930,Бөмбөг,2
+e5_base,plot_diagnostic,q003,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,5,looktv:169811,The Hill,2
+e5_base,plot_diagnostic,q004,Инээдмийн монгол кино үзмээр байна,1,kinosan:2944,Худаг,0
+e5_base,plot_diagnostic,q004,Инээдмийн монгол кино үзмээр байна,2,kinosan:1785,Admin Z,0
+e5_base,plot_diagnostic,q004,Инээдмийн монгол кино үзмээр байна,3,kinosan:258,2 хоёрын 5,2
+e5_base,plot_diagnostic,q004,Инээдмийн монгол кино үзмээр байна,4,kinosan:280,03:30,0
+e5_base,plot_diagnostic,q004,Инээдмийн монгол кино үзмээр байна,5,kinosan:897,Дурлалын магистр,2
+e5_base,plot_diagnostic,q005,Гэр бүлээрээ үзэх адал явдалтай кино,1,looktv:339496,Vacances forcées,1
+e5_base,plot_diagnostic,q005,Гэр бүлээрээ үзэх адал явдалтай кино,2,kinosan:301,Тагнуулч аав,1
+e5_base,plot_diagnostic,q005,Гэр бүлээрээ үзэх адал явдалтай кино,3,kinosan:1785,Admin Z,1
+e5_base,plot_diagnostic,q005,Гэр бүлээрээ үзэх адал явдалтай кино,4,looktv:196796,Unsung Hero,1
+e5_base,plot_diagnostic,q005,Гэр бүлээрээ үзэх адал явдалтай кино,5,kinosan:893,Аз жаргалын шок,1
+e5_base,plot_diagnostic,q006,Нууц тайлж гэмт хэрэг мөрддөг кино,1,kinosan:1785,Admin Z,1
+e5_base,plot_diagnostic,q006,Нууц тайлж гэмт хэрэг мөрддөг кино,2,kinosan:2944,Худаг,0
+e5_base,plot_diagnostic,q006,Нууц тайлж гэмт хэрэг мөрддөг кино,3,looktv:369331,Batman: Hush,2
+e5_base,plot_diagnostic,q006,Нууц тайлж гэмт хэрэг мөрддөг кино,4,looktv:399132,Dead to Rights,0
+e5_base,plot_diagnostic,q006,Нууц тайлж гэмт хэрэг мөрддөг кино,5,looktv:279596,L.A. Confidential,2
+e5_base,plot_diagnostic,q007,Түүхэн үйл явдалтай монгол драм кино,1,kinosan:2896,Солонгос драма монголд,0
+e5_base,plot_diagnostic,q007,Түүхэн үйл явдалтай монгол драм кино,2,kinosan:2942,Халуун бороо,1
+e5_base,plot_diagnostic,q007,Түүхэн үйл явдалтай монгол драм кино,3,kinosan:2944,Худаг,0
+e5_base,plot_diagnostic,q007,Түүхэн үйл явдалтай монгол драм кино,4,kinosan:1785,Admin Z,0
+e5_base,plot_diagnostic,q007,Түүхэн үйл явдалтай монгол драм кино,5,kinosan:1312,Мөнх тэнгэрийн хүчин дор,2
+e5_base,plot_diagnostic,q008,Нөхөрлөлийн тухай гадаад кино,1,looktv:319498,Good Will Hunting,2
+e5_base,plot_diagnostic,q008,Нөхөрлөлийн тухай гадаад кино,2,looktv:507601,Ticket to Paradise,0
+e5_base,plot_diagnostic,q008,Нөхөрлөлийн тухай гадаад кино,3,looktv:69727,Husbands and Wives,1
+e5_base,plot_diagnostic,q008,Нөхөрлөлийн тухай гадаад кино,4,looktv:282098,Don't Worry Darling,0
+e5_base,plot_diagnostic,q008,Нөхөрлөлийн тухай гадаад кино,5,looktv:56672,Get Out,0

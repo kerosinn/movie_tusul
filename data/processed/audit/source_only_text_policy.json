@@ -1,0 +1,12 @@
+{
+  "policy": "No generated, inferred or translated plot descriptions. Published source text only, with attribution.",
+  "changes": [
+    {
+      "movie_id": "looktv:69780",
+      "action": "removed_assistant_mongolian_paraphrase",
+      "replacement": "verbatim_short_primary_source_excerpt",
+      "source_url": "https://www.miramax.com/movie/Cursed/",
+      "full_synopsis_claimed": false
+    }
+  ]
+}

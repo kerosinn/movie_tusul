@@ -1,0 +1,116 @@
+{
+  "by_group": {
+    "all": {
+      "records": 4512,
+      "nonempty": 4424,
+      "under20": 155,
+      "20to79": 153,
+      "80plus": 4116,
+      "length_p10": 88,
+      "length_median": 169,
+      "length_p90": 348,
+      "flags": {
+        "limited_detail_under80chars_or12words": 186,
+        "mostly_latin_script_review_for_mongolian_chat": 67,
+        "catalogue_or_marketing_text": 15,
+        "under_20_chars": 155,
+        "title_only": 32,
+        "punctuation_or_number_only": 77,
+        "missing": 88
+      },
+      "scripts": {
+        "cyrillic_dominant": 4189,
+        "mixed": 91,
+        "latin_dominant": 67,
+        "empty": 165
+      },
+      "imdb_ids": 2493,
+      "imdb_ratings": 2474,
+      "imdb_votes_under20": 15,
+      "imdb_votes_under100": 48
+    },
+    "mongolian": {
+      "records": 1056,
+      "nonempty": 1056,
+      "under20": 76,
+      "20to79": 93,
+      "80plus": 887,
+      "length_p10": 30,
+      "length_median": 243,
+      "length_p90": 625,
+      "flags": {
+        "limited_detail_under80chars_or12words": 99,
+        "under_20_chars": 76,
+        "title_only": 31,
+        "catalogue_or_marketing_text": 6,
+        "mostly_latin_script_review_for_mongolian_chat": 2
+      },
+      "scripts": {
+        "cyrillic_dominant": 1037,
+        "mixed": 17,
+        "latin_dominant": 2
+      },
+      "imdb_ids": 32,
+      "imdb_ratings": 21,
+      "imdb_votes_under20": 7,
+      "imdb_votes_under100": 14
+    },
+    "foreign": {
+      "records": 2779,
+      "nonempty": 2779,
+      "under20": 0,
+      "20to79": 36,
+      "80plus": 2743,
+      "length_p10": 112,
+      "length_median": 166,
+      "length_p90": 185,
+      "flags": {
+        "limited_detail_under80chars_or12words": 55,
+        "mostly_latin_script_review_for_mongolian_chat": 2,
+        "catalogue_or_marketing_text": 8
+      },
+      "scripts": {
+        "cyrillic_dominant": 2741,
+        "mixed": 36,
+        "latin_dominant": 2
+      },
+      "imdb_ids": 2447,
+      "imdb_ratings": 2440,
+      "imdb_votes_under20": 8,
+      "imdb_votes_under100": 31
+    },
+    "unknown": {
+      "records": 677,
+      "nonempty": 589,
+      "under20": 79,
+      "20to79": 24,
+      "80plus": 486,
+      "length_p10": 0,
+      "length_median": 141,
+      "length_p90": 341,
+      "flags": {
+        "under_20_chars": 79,
+        "punctuation_or_number_only": 77,
+        "mostly_latin_script_review_for_mongolian_chat": 63,
+        "missing": 88,
+        "limited_detail_under80chars_or12words": 32,
+        "title_only": 1,
+        "catalogue_or_marketing_text": 1
+      },
+      "scripts": {
+        "cyrillic_dominant": 411,
+        "empty": 165,
+        "latin_dominant": 63,
+        "mixed": 38
+      },
+      "imdb_ids": 14,
+      "imdb_ratings": 13,
+      "imdb_votes_under20": 0,
+      "imdb_votes_under100": 3
+    }
+  },
+  "exact_duplicate_description_groups": 42,
+  "exact_duplicate_description_rows": 263,
+  "near_duplicate_pairs_at_0_85": 0,
+  "method": "All rows structurally screened; length and script flags are heuristics, not semantic quality ratings. Manual sample is reproducible and stratified."
+}

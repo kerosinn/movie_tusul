@@ -1,0 +1,32 @@
+{
+  "total_rows": 4512,
+  "unique_movie_ids": 4512,
+  "looktv_detail_rows_in_file": 3686,
+  "looktv_detail_success": 3686,
+  "source_alignment": {
+    "same_as_live_public_detail": 3491,
+    "same_asset_plot_language_variant": 16,
+    "same_as_source_snapshot": 917,
+    "source_contains_only_punctuation_no_synopsis": 88
+  },
+  "usage_decisions": {
+    "basic_screen_passed_semantics_not_fully_verified": 3734,
+    "hold_for_review": 614,
+    "classification_only_age_metadata_no_plot_training": 164
+  },
+  "semantic_status": {
+    "not_independently_semantically_verified": 4444,
+    "independent_primary_plot_consistent": 1,
+    "sample_text_review_identity_not_fully_verified": 55,
+    "genre_loss_repaired": 1,
+    "wrong_plot_confirmed_and_repaired": 1,
+    "source_text_incomplete": 1,
+    "background_only": 1,
+    "primary_archive_plot_added_exact_title_year": 4,
+    "review_instead_of_plot": 1,
+    "manual_identity_correction": 1,
+    "generic_plot": 1,
+    "promotion_instead_of_plot": 1
+  },
+  "limitations": "All rows audited structurally; external semantic truth not independently verified for all rows."
+}

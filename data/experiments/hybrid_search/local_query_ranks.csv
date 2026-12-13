@@ -1,0 +1,11 @@
+﻿title,query,script,baseline_rank,hybrid_rank
+Баавгай болохсон,Дүү нараа тэжээхийн хажуугаар физикийн олимпиадад бэлддэг хүүхэд,cyr,2,1
+Баавгай болохсон,duu naraa tejeehin hajuugaar fizikiin olimpiadad belddg huuhed,latin,1,1
+Багийн сургууль,Сумын бага сургуулийг хаах шийдвэр гарахад нутгийнхан бужигнадаг,cyr,1,1
+Багийн сургууль,sumiin baga surguuliig haah shiidver garhad nutgiinhan bujigndag,latin,6,1
+Байлдааны даалгавар,Дайнд яваа аавтайгаа уулзахаар фронтыг зорьдог жаал хүү,cyr,1,1
+Байлдааны даалгавар,daind yavaa aavtaigaa uulzahaar frontiig zoridog jaal huu,latin,3,1
+Ах дүү гурав,Өвчтэй тэрбумтан өөр өөр ээжээс төрсөн хүүхдүүддээ хөрөнгөө өвлүүлэх гэдэг,cyr,1,1
+Ах дүү гурав,uvchtei terbumtan uur uur eejees tursun huuhduuddee hurunguu uvluuleh gedeg,latin,1,1
+Асрагч аав,Баян айлын хүүхдийг харахаар эрэгтэй хүн ажилд ордог,cyr,20,14
+Асрагч аав,bayan ailiin huuhdiig harhaar er hun ajild ordog,latin,105,53

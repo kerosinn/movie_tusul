@@ -1,0 +1,18 @@
+{
+  "classification_only_rows": 164,
+  "original_description_kind": {
+    "punctuation_only": 76,
+    "empty": 88
+  },
+  "source_age_rating": "21+",
+  "source_section": "Насанд хүрэгчдийн",
+  "suspected_year_1900": 13,
+  "descriptions_written": 0,
+  "plot_search_training_included": 0,
+  "decision": "User explicitly chose classification-only metadata; no synopsis search or fabrication for these rows.",
+  "dataset_status_counts": {
+    "passes_basic_screen_not_semantically_verified": 3734,
+    "review": 614,
+    "metadata_only_no_plot_required_user_21plus": 164
+  }
+}

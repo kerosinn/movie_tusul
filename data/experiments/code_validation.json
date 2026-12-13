@@ -1,0 +1,6 @@
+{
+  "synthetic_small_model_training_api": "passed",
+  "scope": "Temporary synthetic data and tiny random BERT only; no real embedding model fine-tuning results.",
+  "e5_without_global_corpus_hash": "passed",
+  "embedding_regression_sample_movies": 3
+}

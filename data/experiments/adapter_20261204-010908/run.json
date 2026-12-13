@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "selection": {
+    "e5": {
+      "best_epoch": 12,
+      "epochs_run": 22,
+      "validation": 0.6081196298689377,
+      "reconstruction_max_error": 8.344650268554688e-07
+    },
+    "gemma": {
+      "best_epoch": 2,
+      "epochs_run": 12,
+      "validation": 0.7012869486912706,
+      "reconstruction_max_error": 3.2782554626464844e-07
+    }
+  },
+  "selected": "gemma",
+  "training_pairs": 680
+}

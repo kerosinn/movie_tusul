@@ -1,0 +1,8 @@
+import fs from 'node:fs/promises';
+import {finalizePresentation} from 'file:///C:/Users/dell/.codex/plugins/cache/openai-primary-runtime/presentations/26.1104.12130/skills/presentations/container_tools/artifact_tool_utils.mjs';
+process.env.RUNTIME_NODE_MODULES='C:/Users/dell/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules';
+const root='C:/Users/dell/.codex/plugins/cache/openai-primary-runtime/presentations/26.1104.12130/skills/presentations';
+const candidate='D:/downloads/Tusul/.ppt-build/v3/candidate.pptx',final='D:/downloads/Tusul/output/Hybrid_movie_recommendation_training.pptx';
+try {console.log(await finalizePresentation({workspaceDir:'D:/downloads/Tusul',candidatePath:candidate,finalPath:final,pythonExecutable:'C:/Users/dell/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe',integrityValidatorPath:root+'/container_tools/inspect_presentation_package_integrity.py',layoutValidatorPath:root+'/container_tools/inspect_presentation_layout_geometry.py',layoutArgs:['--expected-slide-size-emu','18288000,10287000','--require-native-table-slide','3','--require-native-table-slide','8','--require-native-table-slide','11'],explicitTotalSlideCount:12,requiredNativeTableOwnerSlides:[3,8,11],requiredNativeChartOwnerSlides:[],verifyArtifactToolImport:true,receiptPath:'D:/downloads/Tusul/.ppt-build/v3/validation.json'}));}
+catch(e){if(e.code==='EPERM'&&e.syscall==='link'){await fs.copyFile(candidate,final,1);await fs.writeFile('D:/downloads/Tusul/.ppt-build/v3/delivery.json',JSON.stringify({validatedBeforeLink:true,deliveryFallback:'copyFile',final})); console.log('Validation passed; delivered with copyFile after unsupported hard-link operation.');}else{console.error(e.message);process.exitCode=1;}}
+

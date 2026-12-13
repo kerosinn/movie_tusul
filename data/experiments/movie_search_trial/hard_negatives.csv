@@ -1,0 +1,293 @@
+﻿query,preferred,preferred_id,lower,lower_id,preferred_grade,lower_grade
+q001,Надад итгээч,kinosan:1279,Good Will Hunting,looktv:319498,1,0
+q001,Надад итгээч,kinosan:1279,Schau mich nicht so an,kinosan:1618,1,0
+q001,Надад итгээч,kinosan:1279,Анхны алхам,kinosan:1494,1,0
+q001,Надад итгээч,kinosan:1279,Ах дүүс,kinosan:270,1,0
+q001,18 нас: Би чамд хайртай,kinosan:1624,Good Will Hunting,looktv:319498,1,0
+q001,18 нас: Би чамд хайртай,kinosan:1624,Schau mich nicht so an,kinosan:1618,1,0
+q001,18 нас: Би чамд хайртай,kinosan:1624,Анхны алхам,kinosan:1494,1,0
+q001,18 нас: Би чамд хайртай,kinosan:1624,Ах дүүс,kinosan:270,1,0
+q001,Би дурламаар байна,kinosan:1718,Good Will Hunting,looktv:319498,1,0
+q001,Би дурламаар байна,kinosan:1718,Schau mich nicht so an,kinosan:1618,1,0
+q001,Би дурламаар байна,kinosan:1718,Анхны алхам,kinosan:1494,1,0
+q001,Би дурламаар байна,kinosan:1718,Ах дүүс,kinosan:270,1,0
+q001,Хайрыг хайрла,kinosan:262,Good Will Hunting,looktv:319498,1,0
+q001,Хайрыг хайрла,kinosan:262,Schau mich nicht so an,kinosan:1618,1,0
+q001,Хайрыг хайрла,kinosan:262,Анхны алхам,kinosan:1494,1,0
+q001,Хайрыг хайрла,kinosan:262,Ах дүүс,kinosan:270,1,0
+q001,Дурлалын магистр,kinosan:897,Good Will Hunting,looktv:319498,1,0
+q001,Дурлалын магистр,kinosan:897,Schau mich nicht so an,kinosan:1618,1,0
+q001,Дурлалын магистр,kinosan:897,Анхны алхам,kinosan:1494,1,0
+q001,Дурлалын магистр,kinosan:897,Ах дүүс,kinosan:270,1,0
+q001,Easy A,looktv:284872,Good Will Hunting,looktv:319498,1,0
+q001,Easy A,looktv:284872,Schau mich nicht so an,kinosan:1618,1,0
+q001,Easy A,looktv:284872,Анхны алхам,kinosan:1494,1,0
+q001,Easy A,looktv:284872,Ах дүүс,kinosan:270,1,0
+q001,Tolkien,looktv:57555,Good Will Hunting,looktv:319498,1,0
+q001,Tolkien,looktv:57555,Schau mich nicht so an,kinosan:1618,1,0
+q001,Tolkien,looktv:57555,Анхны алхам,kinosan:1494,1,0
+q001,Tolkien,looktv:57555,Ах дүүс,kinosan:270,1,0
+q001,Clueless,looktv:80088,Хайрыг хайрла,kinosan:262,2,1
+q001,Clueless,looktv:80088,Tolkien,looktv:57555,2,1
+q001,Clueless,looktv:80088,18 нас: Би чамд хайртай,kinosan:1624,2,1
+q001,Clueless,looktv:80088,Надад итгээч,kinosan:1279,2,1
+q001,Дурласны маргааш,kinosan:1475,Good Will Hunting,looktv:319498,1,0
+q001,Дурласны маргааш,kinosan:1475,Schau mich nicht so an,kinosan:1618,1,0
+q001,Дурласны маргааш,kinosan:1475,Анхны алхам,kinosan:1494,1,0
+q001,Дурласны маргааш,kinosan:1475,Ах дүүс,kinosan:270,1,0
+q001,Хайрын клуб,kinosan:1679,Хайрыг хайрла,kinosan:262,2,1
+q001,Хайрын клуб,kinosan:1679,Tolkien,looktv:57555,2,1
+q001,Хайрын клуб,kinosan:1679,18 нас: Би чамд хайртай,kinosan:1624,2,1
+q001,Хайрын клуб,kinosan:1679,Надад итгээч,kinosan:1279,2,1
+q001,Үүрдийн хайр,kinosan:2408,Good Will Hunting,looktv:319498,1,0
+q001,Үүрдийн хайр,kinosan:2408,Schau mich nicht so an,kinosan:1618,1,0
+q001,Үүрдийн хайр,kinosan:2408,Анхны алхам,kinosan:1494,1,0
+q001,Үүрдийн хайр,kinosan:2408,Ах дүүс,kinosan:270,1,0
+q001,Үлгэрийн хайр,kinosan:259,Good Will Hunting,looktv:319498,1,0
+q001,Үлгэрийн хайр,kinosan:259,Schau mich nicht so an,kinosan:1618,1,0
+q001,Үлгэрийн хайр,kinosan:259,Анхны алхам,kinosan:1494,1,0
+q001,Үлгэрийн хайр,kinosan:259,Ах дүүс,kinosan:270,1,0
+q001,Нэг хоёрын гурав аа,kinosan:271,Good Will Hunting,looktv:319498,1,0
+q001,Нэг хоёрын гурав аа,kinosan:271,Schau mich nicht so an,kinosan:1618,1,0
+q001,Нэг хоёрын гурав аа,kinosan:271,Анхны алхам,kinosan:1494,1,0
+q001,Нэг хоёрын гурав аа,kinosan:271,Ах дүүс,kinosan:270,1,0
+q001,Дурлалын сум,kinosan:289,Good Will Hunting,looktv:319498,1,0
+q001,Дурлалын сум,kinosan:289,Schau mich nicht so an,kinosan:1618,1,0
+q001,Дурлалын сум,kinosan:289,Анхны алхам,kinosan:1494,1,0
+q001,Дурлалын сум,kinosan:289,Ах дүүс,kinosan:270,1,0
+q001,Хайр бол Амьдрал,looktv:441509,Хайрыг хайрла,kinosan:262,2,1
+q001,Хайр бол Амьдрал,looktv:441509,Tolkien,looktv:57555,2,1
+q001,Хайр бол Амьдрал,looktv:441509,18 нас: Би чамд хайртай,kinosan:1624,2,1
+q001,Хайр бол Амьдрал,looktv:441509,Надад итгээч,kinosan:1279,2,1
+q001,Аман хуур,looktv:72461,Good Will Hunting,looktv:319498,1,0
+q001,Аман хуур,looktv:72461,Schau mich nicht so an,kinosan:1618,1,0
+q001,Аман хуур,looktv:72461,Анхны алхам,kinosan:1494,1,0
+q001,Аман хуур,looktv:72461,Ах дүүс,kinosan:270,1,0
+q001,A Cinderella Story: Once Upon a Song,looktv:174919,Хайрыг хайрла,kinosan:262,2,1
+q001,A Cinderella Story: Once Upon a Song,looktv:174919,Tolkien,looktv:57555,2,1
+q001,A Cinderella Story: Once Upon a Song,looktv:174919,18 нас: Би чамд хайртай,kinosan:1624,2,1
+q001,A Cinderella Story: Once Upon a Song,looktv:174919,Надад итгээч,kinosan:1279,2,1
+q002,Сайн уу амьдрал минь 2,kinosan:1676,Schau mich nicht so an,kinosan:1618,1,0
+q002,Сайн уу амьдрал минь 2,kinosan:1676,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Сайн уу амьдрал минь 2,kinosan:1676,Анхны алхам,kinosan:1494,1,0
+q002,Сайн уу амьдрал минь 2,kinosan:1676,Худаг,kinosan:2944,1,0
+q002,Хоёр гүүрний цаана,kinosan:1799,Schau mich nicht so an,kinosan:1618,1,0
+q002,Хоёр гүүрний цаана,kinosan:1799,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Хоёр гүүрний цаана,kinosan:1799,Анхны алхам,kinosan:1494,1,0
+q002,Хоёр гүүрний цаана,kinosan:1799,Худаг,kinosan:2944,1,0
+q002,Between the Temples,looktv:218933,Schau mich nicht so an,kinosan:1618,1,0
+q002,Between the Temples,looktv:218933,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Between the Temples,looktv:218933,Анхны алхам,kinosan:1494,1,0
+q002,Between the Temples,looktv:218933,Худаг,kinosan:2944,1,0
+q002,By the Sea,looktv:324400,Schau mich nicht so an,kinosan:1618,1,0
+q002,By the Sea,looktv:324400,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,By the Sea,looktv:324400,Анхны алхам,kinosan:1494,1,0
+q002,By the Sea,looktv:324400,Худаг,kinosan:2944,1,0
+q002,Perfume,looktv:482398,Schau mich nicht so an,kinosan:1618,1,0
+q002,Perfume,looktv:482398,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Perfume,looktv:482398,Анхны алхам,kinosan:1494,1,0
+q002,Perfume,looktv:482398,Худаг,kinosan:2944,1,0
+q002,Хуримын сюрприз,kinosan:1285,Schau mich nicht so an,kinosan:1618,1,0
+q002,Хуримын сюрприз,kinosan:1285,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Хуримын сюрприз,kinosan:1285,Анхны алхам,kinosan:1494,1,0
+q002,Хуримын сюрприз,kinosan:1285,Худаг,kinosan:2944,1,0
+q002,Гэрлэж амжаагүй явна,kinosan:1572,Schau mich nicht so an,kinosan:1618,1,0
+q002,Гэрлэж амжаагүй явна,kinosan:1572,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Гэрлэж амжаагүй явна,kinosan:1572,Анхны алхам,kinosan:1494,1,0
+q002,Гэрлэж амжаагүй явна,kinosan:1572,Худаг,kinosan:2944,1,0
+q002,Нэг хоёрын гурав аа,kinosan:271,Schau mich nicht so an,kinosan:1618,1,0
+q002,Нэг хоёрын гурав аа,kinosan:271,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Нэг хоёрын гурав аа,kinosan:271,Анхны алхам,kinosan:1494,1,0
+q002,Нэг хоёрын гурав аа,kinosan:271,Худаг,kinosan:2944,1,0
+q002,Beverly Hills Ninja,looktv:69627,Schau mich nicht so an,kinosan:1618,1,0
+q002,Beverly Hills Ninja,looktv:69627,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Beverly Hills Ninja,looktv:69627,Анхны алхам,kinosan:1494,1,0
+q002,Beverly Hills Ninja,looktv:69627,Худаг,kinosan:2944,1,0
+q002,Аман хуур,looktv:72461,Schau mich nicht so an,kinosan:1618,1,0
+q002,Аман хуур,looktv:72461,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Аман хуур,looktv:72461,Анхны алхам,kinosan:1494,1,0
+q002,Аман хуур,looktv:72461,Худаг,kinosan:2944,1,0
+q002,Надад итгээч,kinosan:1279,Schau mich nicht so an,kinosan:1618,1,0
+q002,Надад итгээч,kinosan:1279,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Надад итгээч,kinosan:1279,Анхны алхам,kinosan:1494,1,0
+q002,Надад итгээч,kinosan:1279,Худаг,kinosan:2944,1,0
+q002,Дурласны маргааш,kinosan:1475,Schau mich nicht so an,kinosan:1618,1,0
+q002,Дурласны маргааш,kinosan:1475,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Дурласны маргааш,kinosan:1475,Анхны алхам,kinosan:1494,1,0
+q002,Дурласны маргааш,kinosan:1475,Худаг,kinosan:2944,1,0
+q002,Дурлалын сум,kinosan:289,Schau mich nicht so an,kinosan:1618,1,0
+q002,Дурлалын сум,kinosan:289,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,looktv:469907,1,0
+q002,Дурлалын сум,kinosan:289,Анхны алхам,kinosan:1494,1,0
+q002,Дурлалын сум,kinosan:289,Худаг,kinosan:2944,1,0
+q003,Том амжилт: Том Толгойтын адал явдал 3,kinosan:2153,Од ба гэгээ,kinosan:2562,2,0
+q003,Том амжилт: Том Толгойтын адал явдал 3,kinosan:2153,Good Will Hunting,looktv:319498,2,0
+q003,Том амжилт: Том Толгойтын адал явдал 3,kinosan:2153,Амьдралоги,kinosan:1776,2,0
+q003,Том амжилт: Том Толгойтын адал явдал 3,kinosan:2153,Кино шиг амьдрал,kinosan:892,2,0
+q003,Галт шувуу,kinosan:2167,Од ба гэгээ,kinosan:2562,2,0
+q003,Галт шувуу,kinosan:2167,Good Will Hunting,looktv:319498,2,0
+q003,Галт шувуу,kinosan:2167,Амьдралоги,kinosan:1776,2,0
+q003,Галт шувуу,kinosan:2167,Кино шиг амьдрал,kinosan:892,2,0
+q003,Бөмбөг,kinosan:930,Од ба гэгээ,kinosan:2562,2,0
+q003,Бөмбөг,kinosan:930,Good Will Hunting,looktv:319498,2,0
+q003,Бөмбөг,kinosan:930,Амьдралоги,kinosan:1776,2,0
+q003,Бөмбөг,kinosan:930,Кино шиг амьдрал,kinosan:892,2,0
+q003,The Hill,looktv:169811,Од ба гэгээ,kinosan:2562,2,0
+q003,The Hill,looktv:169811,Good Will Hunting,looktv:319498,2,0
+q003,The Hill,looktv:169811,Амьдралоги,kinosan:1776,2,0
+q003,The Hill,looktv:169811,Кино шиг амьдрал,kinosan:892,2,0
+q003,Next Goal Wins,looktv:172268,Од ба гэгээ,kinosan:2562,2,0
+q003,Next Goal Wins,looktv:172268,Good Will Hunting,looktv:319498,2,0
+q003,Next Goal Wins,looktv:172268,Амьдралоги,kinosan:1776,2,0
+q003,Next Goal Wins,looktv:172268,Кино шиг амьдрал,kinosan:892,2,0
+q003,Miracle,looktv:174548,Од ба гэгээ,kinosan:2562,2,0
+q003,Miracle,looktv:174548,Good Will Hunting,looktv:319498,2,0
+q003,Miracle,looktv:174548,Амьдралоги,kinosan:1776,2,0
+q003,Miracle,looktv:174548,Кино шиг амьдрал,kinosan:892,2,0
+q003,Dodgeball: A True Underdog Story,looktv:287528,Од ба гэгээ,kinosan:2562,2,0
+q003,Dodgeball: A True Underdog Story,looktv:287528,Good Will Hunting,looktv:319498,2,0
+q003,Dodgeball: A True Underdog Story,looktv:287528,Амьдралоги,kinosan:1776,2,0
+q003,Dodgeball: A True Underdog Story,looktv:287528,Кино шиг амьдрал,kinosan:892,2,0
+q003,You Gotta Believe,looktv:323851,Од ба гэгээ,kinosan:2562,2,0
+q003,You Gotta Believe,looktv:323851,Good Will Hunting,looktv:319498,2,0
+q003,You Gotta Believe,looktv:323851,Амьдралоги,kinosan:1776,2,0
+q003,You Gotta Believe,looktv:323851,Кино шиг амьдрал,kinosan:892,2,0
+q003,Eddie the Eagle,looktv:56368,Од ба гэгээ,kinosan:2562,2,0
+q003,Eddie the Eagle,looktv:56368,Good Will Hunting,looktv:319498,2,0
+q003,Eddie the Eagle,looktv:56368,Амьдралоги,kinosan:1776,2,0
+q003,Eddie the Eagle,looktv:56368,Кино шиг амьдрал,kinosan:892,2,0
+q004,2 хоёрын 5,kinosan:258,Зүрхэнд гэрэлтэх од,kinosan:926,2,0
+q004,2 хоёрын 5,kinosan:258,Инээдээр гоёсон Монгол,looktv:325296,2,1
+q004,2 хоёрын 5,kinosan:258,Чингис хаан,kinosan:1807,2,0
+q004,2 хоёрын 5,kinosan:258,Худаг,kinosan:2944,2,0
+q004,Дурлалын магистр,kinosan:897,Зүрхэнд гэрэлтэх од,kinosan:926,2,0
+q004,Дурлалын магистр,kinosan:897,Инээдээр гоёсон Монгол,looktv:325296,2,1
+q004,Дурлалын магистр,kinosan:897,Чингис хаан,kinosan:1807,2,0
+q004,Дурлалын магистр,kinosan:897,Худаг,kinosan:2944,2,0
+q004,Хамгийн сайхан нь,kinosan:917,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q004,Хамгийн сайхан нь,kinosan:917,Чингис хаан,kinosan:1807,1,0
+q004,Хамгийн сайхан нь,kinosan:917,Худаг,kinosan:2944,1,0
+q004,Хамгийн сайхан нь,kinosan:917,Манай аялгуу,looktv:72493,1,0
+q004,Инээдээр гоёсон Монгол,looktv:325296,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q004,Инээдээр гоёсон Монгол,looktv:325296,Чингис хаан,kinosan:1807,1,0
+q004,Инээдээр гоёсон Монгол,looktv:325296,Худаг,kinosan:2944,1,0
+q004,Инээдээр гоёсон Монгол,looktv:325296,Манай аялгуу,looktv:72493,1,0
+q004,Нянгар хаданд гарсан нь,kinosan:288,Зүрхэнд гэрэлтэх од,kinosan:926,2,0
+q004,Нянгар хаданд гарсан нь,kinosan:288,Инээдээр гоёсон Монгол,looktv:325296,2,1
+q004,Нянгар хаданд гарсан нь,kinosan:288,Чингис хаан,kinosan:1807,2,0
+q004,Нянгар хаданд гарсан нь,kinosan:288,Худаг,kinosan:2944,2,0
+q004,Гулгаа,kinosan:2630,Зүрхэнд гэрэлтэх од,kinosan:926,2,0
+q004,Гулгаа,kinosan:2630,Инээдээр гоёсон Монгол,looktv:325296,2,1
+q004,Гулгаа,kinosan:2630,Чингис хаан,kinosan:1807,2,0
+q004,Гулгаа,kinosan:2630,Худаг,kinosan:2944,2,0
+q004,Хөхөө гэрлэх дөхлөө,kinosan:2810,Зүрхэнд гэрэлтэх од,kinosan:926,2,0
+q004,Хөхөө гэрлэх дөхлөө,kinosan:2810,Инээдээр гоёсон Монгол,looktv:325296,2,1
+q004,Хөхөө гэрлэх дөхлөө,kinosan:2810,Чингис хаан,kinosan:1807,2,0
+q004,Хөхөө гэрлэх дөхлөө,kinosan:2810,Худаг,kinosan:2944,2,0
+q004,Сүүлчийн монита,looktv:385296,Зүрхэнд гэрэлтэх од,kinosan:926,2,0
+q004,Сүүлчийн монита,looktv:385296,Инээдээр гоёсон Монгол,looktv:325296,2,1
+q004,Сүүлчийн монита,looktv:385296,Чингис хаан,kinosan:1807,2,0
+q004,Сүүлчийн монита,looktv:385296,Худаг,kinosan:2944,2,0
+q004,Моралаш- Сургуулийн паян,looktv:453996,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q004,Моралаш- Сургуулийн паян,looktv:453996,Чингис хаан,kinosan:1807,1,0
+q004,Моралаш- Сургуулийн паян,looktv:453996,Худаг,kinosan:2944,1,0
+q004,Моралаш- Сургуулийн паян,looktv:453996,Манай аялгуу,looktv:72493,1,0
+q007,Мөнх тэнгэрийн хүчин дор,kinosan:1312,Солонгос драма монголд,kinosan:2896,2,0
+q007,Мөнх тэнгэрийн хүчин дор,kinosan:1312,Монгол хүү,kinosan:2665,2,0
+q007,Мөнх тэнгэрийн хүчин дор,kinosan:1312,Монгол төрийн товчоон,kinosan:1550,2,1
+q007,Мөнх тэнгэрийн хүчин дор,kinosan:1312,БНМАУ,looktv:305796,2,1
+q007,Учиртай гурав,kinosan:211,Солонгос драма монголд,kinosan:2896,1,0
+q007,Учиртай гурав,kinosan:211,Монгол хүү,kinosan:2665,1,0
+q007,Учиртай гурав,kinosan:211,Гурван долоо хоног,kinosan:283,1,0
+q007,Учиртай гурав,kinosan:211,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q007,Уулын төмөр,kinosan:260,Солонгос драма монголд,kinosan:2896,1,0
+q007,Уулын төмөр,kinosan:260,Монгол хүү,kinosan:2665,1,0
+q007,Уулын төмөр,kinosan:260,Гурван долоо хоног,kinosan:283,1,0
+q007,Уулын төмөр,kinosan:260,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q007,Халуун бороо,kinosan:2942,Солонгос драма монголд,kinosan:2896,1,0
+q007,Халуун бороо,kinosan:2942,Монгол хүү,kinosan:2665,1,0
+q007,Халуун бороо,kinosan:2942,Гурван долоо хоног,kinosan:283,1,0
+q007,Халуун бороо,kinosan:2942,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q007,Монгол төрийн товчоон,kinosan:1550,Солонгос драма монголд,kinosan:2896,1,0
+q007,Монгол төрийн товчоон,kinosan:1550,Монгол хүү,kinosan:2665,1,0
+q007,Монгол төрийн товчоон,kinosan:1550,Гурван долоо хоног,kinosan:283,1,0
+q007,Монгол төрийн товчоон,kinosan:1550,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q007,Мандухай сэцэн хатан,kinosan:2277,Солонгос драма монголд,kinosan:2896,2,0
+q007,Мандухай сэцэн хатан,kinosan:2277,Монгол хүү,kinosan:2665,2,0
+q007,Мандухай сэцэн хатан,kinosan:2277,Монгол төрийн товчоон,kinosan:1550,2,1
+q007,Мандухай сэцэн хатан,kinosan:2277,БНМАУ,looktv:305796,2,1
+q007,Түүх Мартахгүй 2,kinosan:2647,Солонгос драма монголд,kinosan:2896,2,0
+q007,Түүх Мартахгүй 2,kinosan:2647,Монгол хүү,kinosan:2665,2,0
+q007,Түүх Мартахгүй 2,kinosan:2647,Монгол төрийн товчоон,kinosan:1550,2,1
+q007,Түүх Мартахгүй 2,kinosan:2647,БНМАУ,looktv:305796,2,1
+q007,Мандхай цэцэн хатан 1,kinosan:2739,Солонгос драма монголд,kinosan:2896,2,0
+q007,Мандхай цэцэн хатан 1,kinosan:2739,Монгол хүү,kinosan:2665,2,0
+q007,Мандхай цэцэн хатан 1,kinosan:2739,Монгол төрийн товчоон,kinosan:1550,2,1
+q007,Мандхай цэцэн хатан 1,kinosan:2739,БНМАУ,looktv:305796,2,1
+q007,Үхэл амьдралын заагт,kinosan:900,Солонгос драма монголд,kinosan:2896,1,0
+q007,Үхэл амьдралын заагт,kinosan:900,Монгол хүү,kinosan:2665,1,0
+q007,Үхэл амьдралын заагт,kinosan:900,Гурван долоо хоног,kinosan:283,1,0
+q007,Үхэл амьдралын заагт,kinosan:900,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q007,Манай аялгуу,looktv:72493,Солонгос драма монголд,kinosan:2896,1,0
+q007,Манай аялгуу,looktv:72493,Монгол хүү,kinosan:2665,1,0
+q007,Манай аялгуу,looktv:72493,Гурван долоо хоног,kinosan:283,1,0
+q007,Манай аялгуу,looktv:72493,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q007,Цогт тайж,kinosan:2272,Солонгос драма монголд,kinosan:2896,2,0
+q007,Цогт тайж,kinosan:2272,Монгол хүү,kinosan:2665,2,0
+q007,Цогт тайж,kinosan:2272,Монгол төрийн товчоон,kinosan:1550,2,1
+q007,Цогт тайж,kinosan:2272,БНМАУ,looktv:305796,2,1
+q007,БНМАУ,looktv:305796,Солонгос драма монголд,kinosan:2896,1,0
+q007,БНМАУ,looktv:305796,Монгол хүү,kinosan:2665,1,0
+q007,БНМАУ,looktv:305796,Гурван долоо хоног,kinosan:283,1,0
+q007,БНМАУ,looktv:305796,Зүрхэнд гэрэлтэх од,kinosan:926,1,0
+q008,Good Will Hunting,looktv:319498,Husbands and Wives,looktv:69727,2,1
+q008,Good Will Hunting,looktv:319498,America's Sweethearts,looktv:86610,2,0
+q008,Good Will Hunting,looktv:319498,Niagara,looktv:146709,2,0
+q008,Good Will Hunting,looktv:319498,Death at a Funeral,looktv:173741,2,0
+q008,The Wedding Banquet,looktv:340696,Husbands and Wives,looktv:69727,2,1
+q008,The Wedding Banquet,looktv:340696,America's Sweethearts,looktv:86610,2,0
+q008,The Wedding Banquet,looktv:340696,Niagara,looktv:146709,2,0
+q008,The Wedding Banquet,looktv:340696,Death at a Funeral,looktv:173741,2,0
+q008,Remember Me,looktv:434498,America's Sweethearts,looktv:86610,1,0
+q008,Remember Me,looktv:434498,Niagara,looktv:146709,1,0
+q008,Remember Me,looktv:434498,Death at a Funeral,looktv:173741,1,0
+q008,Remember Me,looktv:434498,Ticket to Paradise,looktv:507601,1,0
+q008,Husbands and Wives,looktv:69727,America's Sweethearts,looktv:86610,1,0
+q008,Husbands and Wives,looktv:69727,Niagara,looktv:146709,1,0
+q008,Husbands and Wives,looktv:69727,Death at a Funeral,looktv:173741,1,0
+q008,Husbands and Wives,looktv:69727,Ticket to Paradise,looktv:507601,1,0
+q008,Little Women,looktv:175180,America's Sweethearts,looktv:86610,1,0
+q008,Little Women,looktv:175180,Niagara,looktv:146709,1,0
+q008,Little Women,looktv:175180,Death at a Funeral,looktv:173741,1,0
+q008,Little Women,looktv:175180,Ticket to Paradise,looktv:507601,1,0
+q008,The Garfield Movie,looktv:200312,America's Sweethearts,looktv:86610,1,0
+q008,The Garfield Movie,looktv:200312,Niagara,looktv:146709,1,0
+q008,The Garfield Movie,looktv:200312,Death at a Funeral,looktv:173741,1,0
+q008,The Garfield Movie,looktv:200312,Ticket to Paradise,looktv:507601,1,0
+q008,Teen Titans Go! To the Movies,looktv:205940,Husbands and Wives,looktv:69727,2,1
+q008,Teen Titans Go! To the Movies,looktv:205940,America's Sweethearts,looktv:86610,2,0
+q008,Teen Titans Go! To the Movies,looktv:205940,Niagara,looktv:146709,2,0
+q008,Teen Titans Go! To the Movies,looktv:205940,Death at a Funeral,looktv:173741,2,0
+q008,Cats & Dogs,looktv:342402,America's Sweethearts,looktv:86610,1,0
+q008,Cats & Dogs,looktv:342402,Niagara,looktv:146709,1,0
+q008,Cats & Dogs,looktv:342402,Death at a Funeral,looktv:173741,1,0
+q008,Cats & Dogs,looktv:342402,Ticket to Paradise,looktv:507601,1,0
+q008,He’s Just Not That Into You,looktv:388498,America's Sweethearts,looktv:86610,1,0
+q008,He’s Just Not That Into You,looktv:388498,Niagara,looktv:146709,1,0
+q008,He’s Just Not That Into You,looktv:388498,Death at a Funeral,looktv:173741,1,0
+q008,He’s Just Not That Into You,looktv:388498,Ticket to Paradise,looktv:507601,1,0
+q008,The Hard Way,looktv:69588,America's Sweethearts,looktv:86610,1,0
+q008,The Hard Way,looktv:69588,Niagara,looktv:146709,1,0
+q008,The Hard Way,looktv:69588,Death at a Funeral,looktv:173741,1,0
+q008,The Hard Way,looktv:69588,Ticket to Paradise,looktv:507601,1,0
+q008,Detention,looktv:69799,America's Sweethearts,looktv:86610,1,0
+q008,Detention,looktv:69799,Niagara,looktv:146709,1,0
+q008,Detention,looktv:69799,Death at a Funeral,looktv:173741,1,0
+q008,Detention,looktv:69799,Ticket to Paradise,looktv:507601,1,0
+q008,Young Sherlock Holmes,looktv:69962,Husbands and Wives,looktv:69727,2,1
+q008,Young Sherlock Holmes,looktv:69962,America's Sweethearts,looktv:86610,2,0
+q008,Young Sherlock Holmes,looktv:69962,Niagara,looktv:146709,2,0
+q008,Young Sherlock Holmes,looktv:69962,Death at a Funeral,looktv:173741,2,0
+q008,Cats and Dogs: The Revenge of Kitty Galore,looktv:73769,America's Sweethearts,looktv:86610,1,0
+q008,Cats and Dogs: The Revenge of Kitty Galore,looktv:73769,Niagara,looktv:146709,1,0
+q008,Cats and Dogs: The Revenge of Kitty Galore,looktv:73769,Death at a Funeral,looktv:173741,1,0
+q008,Cats and Dogs: The Revenge of Kitty Galore,looktv:73769,Ticket to Paradise,looktv:507601,1,0

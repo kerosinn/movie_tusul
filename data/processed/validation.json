@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "check": "All discovered Kinosan IDs have a detail record",
+      "passed": true
+    },
+    {
+      "check": "Kinosan IDs are unique",
+      "passed": true
+    },
+    {
+      "check": "Canonical movie IDs are unique",
+      "passed": true
+    },
+    {
+      "check": "Canonical normalized title/year keys have no remaining duplicates",
+      "passed": true
+    },
+    {
+      "check": "Each source movie ID is assigned exactly once",
+      "passed": true
+    },
+    {
+      "check": "All source and rating foreign keys resolve",
+      "passed": true
+    },
+    {
+      "check": "MovieLens rating scale is valid",
+      "passed": true
+    },
+    {
+      "check": "MovieLens users and source labels are explicit",
+      "passed": true
+    },
+    {
+      "check": "MovieLens user/movie pairs are unique",
+      "passed": true
+    },
+    {
+      "check": "IMDb aggregate ratings exactly match downloaded reference",
+      "passed": true
+    },
+    {
+      "check": "No guessed Netflix or Univision availability",
+      "passed": true
+    },
+    {
+      "check": "Subtitle tags are not movie genres",
+      "passed": true
+    },
+    {
+      "check": "Wowkino bulk failures are disclosed",
+      "passed": true
+    },
+    {
+      "check": "SQLite integrity check passes",
+      "passed": true
+    },
+    {
+      "check": "SQLite foreign keys have no violations",
+      "passed": true
+    },
+    {
+      "check": "SQLite counts reconcile with CSV",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "limitations": "Automated structural/source reconciliation, not manual identity or content validation."
+}

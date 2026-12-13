@@ -1,0 +1,9 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "seed": 42,
+  "catalog_queries": 24,
+  "training_pairs": 576,
+  "selected_on_catalog_validation": "gemma_tuned",
+  "errors": {}
+}

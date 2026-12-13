@@ -1,0 +1,13 @@
+sentence-transformers>=5.1,<6
+transformers>=4.56,<5
+datasets>=3,<5
+accelerate>=1,<2
+jupyterlab>=4,<5
+ipykernel>=6,<8
+nbformat>=5,<6
+nbclient>=0.10,<1
+nbconvert>=7,<8
+numpy>=1.26,<3
+pandas>=2,<3
+matplotlib>=3.8,<4
+ipywidgets>=8,<9

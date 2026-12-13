@@ -1,0 +1,31 @@
+{
+  "preprocessing": {
+    "source_sha256": "553849f356fe92b1acbc798718684581d01cdfa54f22880af0189c936510c7d7",
+    "input_rows": 4512,
+    "retrieval_rows": 3734,
+    "groups": {
+      "foreign": 2619,
+      "mongolian": 829,
+      "unknown": 286
+    },
+    "missing_genres": 572,
+    "exclusions": {
+      "Текст хайлтаас түр хассан": 778
+    },
+    "corpus_sha256": "a87dba76990323bff3cc5f5428edf36ff4703023aad2f6ef6ef6ba6e8b931c08"
+  },
+  "embedding_requested": true,
+  "successful_embedding_methods": [
+    "e5",
+    "embeddinggemma"
+  ],
+  "embedding_errors": {},
+  "human_labeled_pairs": 0,
+  "training_requested": false,
+  "trained_models": {},
+  "training_errors": {},
+  "measured_comparison_rows": 0,
+  "rating_experiment_requested": true,
+  "rating_method_selected": "popularity",
+  "python_version": "3.12.16 (main, Nov 11 2026, 00:20:04) [MSC v.1944 64 bit (AMD64)]"
+}

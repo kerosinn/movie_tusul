@@ -1,0 +1,40 @@
+User-Agent: *
+Allow: /product/triple
+Allow: /mobiletv
+Allow: /vaslist
+Allow: /service/payment
+Allow: /movie-san
+Allow: /movie-package
+Allow: /order/newuser
+Allow: /service/wifi
+Allow: /service/review
+Allow: /vaslist/offset
+Allow: /vaslist/admincode
+Allow: /vaslist/addon
+Allow: /vaslist/tugs
+Allow: /channel/main
+Allow: /channel/main?type=pop
+Allow: /channel/main?type=sub
+Allow: /promotion
+Allow: /helpdesk
+Allow: /helpdesk/1
+Allow: /helpdesk/2
+Allow: /helpdesk/3
+Allow: /helpdesk/4
+Allow: /helpdesk/5
+Allow: /helpdesk/6
+Allow: /helpdesk/8
+Allow: /nuat
+Allow: /bagts
+Allow: /game
+Disallow: /ServiceSudalgaa
+Disallow: /Sudalgaa
+Disallow: /video
+Disallow: /css
+Disallow: /js
+Disallow: /assets
+Disallow: /botlogin
+Disallow: /assets
+
+
+

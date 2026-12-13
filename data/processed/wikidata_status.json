@@ -1,0 +1,7 @@
+{
+  "rows": 553,
+  "unique_entities": 466,
+  "query": "SELECT ?film ?filmLabel ?filmAltLabel ?title ?imdb ?date ?genre ?genreLabel ?director ?directorLabel ?country ?countryLabel WHERE {\n VALUES ?country {wd:Q711 wd:Q212056}\n ?film wdt:P495 ?country.\n ?film wdt:P31/wdt:P279* wd:Q11424.\n OPTIONAL {?film wdt:P345 ?imdb}\n OPTIONAL {?film wdt:P1476 ?title}\n OPTIONAL {?film wdt:P577 ?date}\n OPTIONAL {?film wdt:P136 ?genre}\n OPTIONAL {?film wdt:P57 ?director}\n SERVICE wikibase:label {bd:serviceParam wikibase:language \"mn,en\"}\n}",
+  "source_url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Ffilm%20%3FfilmLabel%20%3FfilmAltLabel%20%3Ftitle%20%3Fimdb%20%3Fdate%20%3Fgenre%20%3FgenreLabel%20%3Fdirector%20%3FdirectorLabel%20%3Fcountry%20%3FcountryLabel%20WHERE%20%7B%0A%20VALUES%20%3Fcountry%20%7Bwd%3AQ711%20wd%3AQ212056%7D%0A%20%3Ffilm%20wdt%3AP495%20%3Fcountry.%0A%20%3Ffilm%20wdt%3AP31/wdt%3AP279%2A%20wd%3AQ11424.%0A%20OPTIONAL%20%7B%3Ffilm%20wdt%3AP345%20%3Fimdb%7D%0A%20OPTIONAL%20%7B%3Ffilm%20wdt%3AP1476%20%3Ftitle%7D%0A%20OPTIONAL%20%7B%3Ffilm%20wdt%3AP577%20%3Fdate%7D%0A%20OPTIONAL%20%7B%3Ffilm%20wdt%3AP136%20%3Fgenre%7D%0A%20OPTIONAL%20%7B%3Ffilm%20wdt%3AP57%20%3Fdirector%7D%0A%20SERVICE%20wikibase%3Alabel%20%7Bbd%3AserviceParam%20wikibase%3Alanguage%20%22mn%2Cen%22%7D%0A%7D",
+  "license": "CC0"
+}

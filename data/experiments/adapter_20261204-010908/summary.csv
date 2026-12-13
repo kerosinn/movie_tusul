@@ -1,0 +1,17 @@
+﻿model,split,task,queries,ndcg,precision
+e5_adapter,test,genre,6,0.18831097246358822,0.36666666666666664
+e5_adapter,test,plot_pool,3,0.24515645377063255,0.6
+e5_adapter,validation,genre,6,0.2162392597378755,0.5333333333333333
+e5_adapter,validation,plot_pool,1,1.0,1.0
+e5_base,test,genre,6,0.34963075880410793,0.4666666666666666
+e5_base,test,plot_pool,3,0.34999588974569823,0.4666666666666666
+e5_base,validation,genre,6,0.48447386160948663,0.8666666666666667
+e5_base,validation,plot_pool,1,0.3333333333333333,1.0
+gemma_adapter,test,genre,6,0.12879254422055544,0.3
+gemma_adapter,test,plot_pool,3,0.4442851689535445,0.6666666666666666
+gemma_adapter,validation,genre,6,0.4025738973825412,0.6333333333333334
+gemma_adapter,validation,plot_pool,1,1.0,1.0
+gemma_base,test,genre,6,0.4302687744853945,0.6000000000000001
+gemma_base,test,plot_pool,3,0.29812510425648364,0.6
+gemma_base,validation,genre,6,0.2866304212543191,0.6333333333333334
+gemma_base,validation,plot_pool,1,0.2577212905719748,0.4

@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip",
+    "file": "ml-latest-small.zip",
+    "bytes": 978202,
+    "checked_at": "2026-11-05T14:20:24.086616+00:00"
+  },
+  {
+    "url": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "file": "title.ratings.tsv.gz",
+    "bytes": 8735450,
+    "checked_at": "2026-11-05T14:20:24.086861+00:00"
+  },
+  {
+    "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+    "file": "title.basics.tsv.gz",
+    "bytes": 229819845,
+    "checked_at": "2026-11-05T14:20:24.087072+00:00"
+  }
+]

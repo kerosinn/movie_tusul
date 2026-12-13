@@ -1,0 +1,10 @@
+{
+  "original_records": 4512,
+  "basic_screen_passed": 3732,
+  "review_records": 780,
+  "non_film_title_cues": 63,
+  "genre_union_changed_records": 1992,
+  "imdb_mongolian_ratings_before": 21,
+  "imdb_mongolian_ratings_after_manual_fix": 22,
+  "limitation": "Basic structural screening and selected manual repairs; not a claim that every synopsis is correct or complete."
+}

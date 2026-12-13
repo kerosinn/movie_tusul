@@ -1,0 +1,24 @@
+{
+  "missing_before": {
+    "production_countries": 1806,
+    "year": 3,
+    "genres_combined": 837,
+    "director": 453,
+    "cast": 392,
+    "runtime_minutes": 349,
+    "poster_url": 17
+  },
+  "missing_after": {
+    "production_countries": 1670,
+    "year": 3,
+    "genres_combined": 837,
+    "director": 450,
+    "cast": 392,
+    "runtime_minutes": 349,
+    "poster_url": 17
+  },
+  "changes": 139,
+  "identity_review": 17,
+  "query_errors": [],
+  "policy": "No generated synopsis; no inference of country from language or platform; unresolved values remain empty."
+}

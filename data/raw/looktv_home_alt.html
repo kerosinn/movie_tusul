@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html ng-app="app" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <title>LookTV</title>
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width">
+  <link id ="favicon" rel="icon" type="image/png" href="assets/img/dist/favicon.png"/>
+  <link rel="stylesheet" href="styles.min.css?v=1.0.32">
+
+</head>
+
+<body keyboard class="bg-color">
+  <div ui-view="menu" class="menu-view"></div>
+  <div id="mosaic" ui-view="mosaic" class="mosaic-view" ng-class="{'no-bg': vm.video, 'vertical-fixed':vm.isZapper||vm.hideMosaic}"></div>
+  <div ui-view="arrows" class="arrows-view"></div>
+  <script src="resize.js?v=1.0.32"></script>
+  <script src="libs.min.js?v=1.0.32"></script>
+  <script src="app.min.js?v=1.0.32"></script>
+  <script src="templates.min.js?v=1.0.32"></script>
+
+</body>
+
+</html>

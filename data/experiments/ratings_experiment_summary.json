@@ -1,0 +1,152 @@
+{
+  "source": "MovieLens ratings linked to the audited retrieval catalogue",
+  "split_rows": {
+    "train": 30289,
+    "validation": 3488,
+    "test": 3488
+  },
+  "candidate_movies": 1317,
+  "users": 546,
+  "selection_split": "validation",
+  "selected_method": "popularity",
+  "hybrid_content_weights": {
+    "e5_hybrid": 0.25,
+    "embeddinggemma_hybrid": 0.5
+  },
+  "svd_trials": [
+    {
+      "factors": 50,
+      "epochs": 20,
+      "validation_rmse": 0.9904009699821472
+    },
+    {
+      "factors": 50,
+      "epochs": 50,
+      "validation_rmse": 0.995239794254303
+    },
+    {
+      "factors": 100,
+      "epochs": 20,
+      "validation_rmse": 0.9266712069511414
+    },
+    {
+      "factors": 100,
+      "epochs": 50,
+      "validation_rmse": 0.9098275303840637
+    }
+  ],
+  "comparison": [
+    {
+      "method": "svd",
+      "split": "validation",
+      "users": 453,
+      "precision_at_10": 0.02207505518763797,
+      "recall_at_10": 0.07311056309400679,
+      "ndcg_at_10": 0.05147924093005023,
+      "catalog_coverage": 0.40774487471526194
+    },
+    {
+      "method": "popularity",
+      "split": "validation",
+      "users": 453,
+      "precision_at_10": 0.03951434878587196,
+      "recall_at_10": 0.12785404134741882,
+      "ndcg_at_10": 0.0896000942381825,
+      "catalog_coverage": 0.058466211085801065
+    },
+    {
+      "method": "e5_content",
+      "split": "validation",
+      "users": 453,
+      "precision_at_10": 0.0064017660044150115,
+      "recall_at_10": 0.021173776554571255,
+      "ndcg_at_10": 0.01148368579537787,
+      "catalog_coverage": 0.20956719817767655
+    },
+    {
+      "method": "embeddinggemma_content",
+      "split": "validation",
+      "users": 453,
+      "precision_at_10": 0.012803532008830023,
+      "recall_at_10": 0.04181584910061731,
+      "ndcg_at_10": 0.029803697281938896,
+      "catalog_coverage": 0.23917995444191345
+    },
+    {
+      "method": "e5_hybrid",
+      "split": "validation",
+      "users": 453,
+      "precision_at_10": 0.024282560706401765,
+      "recall_at_10": 0.09092354787719026,
+      "ndcg_at_10": 0.05782785666103747,
+      "catalog_coverage": 0.3690205011389522
+    },
+    {
+      "method": "embeddinggemma_hybrid",
+      "split": "validation",
+      "users": 453,
+      "precision_at_10": 0.0282560706401766,
+      "recall_at_10": 0.09991115396744536,
+      "ndcg_at_10": 0.06778260607763859,
+      "catalog_coverage": 0.2984054669703872
+    },
+    {
+      "method": "svd",
+      "split": "test",
+      "users": 448,
+      "precision_at_10": 0.02544642857142857,
+      "recall_at_10": 0.08511468683328134,
+      "ndcg_at_10": 0.05278878576791995,
+      "catalog_coverage": 0.4054669703872437
+    },
+    {
+      "method": "popularity",
+      "split": "test",
+      "users": 448,
+      "precision_at_10": 0.03370535714285715,
+      "recall_at_10": 0.1052000911604827,
+      "ndcg_at_10": 0.0709451024531004,
+      "catalog_coverage": 0.058466211085801065
+    },
+    {
+      "method": "e5_content",
+      "split": "test",
+      "users": 448,
+      "precision_at_10": 0.0062499999999999995,
+      "recall_at_10": 0.02122269960615825,
+      "ndcg_at_10": 0.014161847078906411,
+      "catalog_coverage": 0.2126044039483675
+    },
+    {
+      "method": "embeddinggemma_content",
+      "split": "test",
+      "users": 448,
+      "precision_at_10": 0.013169642857142857,
+      "recall_at_10": 0.03769209421860696,
+      "ndcg_at_10": 0.02627234731561761,
+      "catalog_coverage": 0.23690205011389523
+    },
+    {
+      "method": "e5_hybrid",
+      "split": "test",
+      "users": 448,
+      "precision_at_10": 0.024107142857142858,
+      "recall_at_10": 0.0769006582436066,
+      "ndcg_at_10": 0.05191662937297286,
+      "catalog_coverage": 0.3682611996962794
+    },
+    {
+      "method": "embeddinggemma_hybrid",
+      "split": "test",
+      "users": 448,
+      "precision_at_10": 0.024999999999999998,
+      "recall_at_10": 0.08094267564366871,
+      "ndcg_at_10": 0.05525461790831139,
+      "catalog_coverage": 0.2999240698557327
+    }
+  ],
+  "cold_item_holdout_rows": {
+    "validation": 34,
+    "test": 74
+  }
+}

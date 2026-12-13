@@ -1,0 +1,39 @@
+{
+  "kinosan_index_rows": 942,
+  "kinosan_detail_rows": 942,
+  "kinosan_detail_missing_ids": [],
+  "looktv_all_catalog_rows": 4373,
+  "looktv_movie_records": 3686,
+  "source_movie_rows": 4628,
+  "master_movie_records": 4512,
+  "merged_source_records": 116,
+  "catalog_groups": {
+    "foreign": 2779,
+    "mongolian": 1056,
+    "unknown": 677
+  },
+  "missing_fields": {
+    "year": 3,
+    "genres": 840,
+    "overview": 88,
+    "director": 1379,
+    "cast": 3672,
+    "runtime_minutes": 349,
+    "poster_url": 17
+  },
+  "text_similarity_ready": 4269,
+  "imdb_unique_exact_title_year_candidates": 2493,
+  "imdb_with_aggregate_rating": 2474,
+  "wikidata_matched_movie_candidates": 2712,
+  "matched_movielens_ratings": 39856,
+  "matched_movielens_users": 609,
+  "matched_movielens_movies": 1472,
+  "review_queue_rows": 153,
+  "wowkino_bulk_status": "HTTP 403; one supplied page kept as unverified metadata separately",
+  "univision_status": "No direct catalogue obtained",
+  "netflix_status": "No current availability obtained",
+  "completeness": "All discovered Kinosan IDs attempted; all received LookTV categories included. Source missing fields remain missing; identity candidates are not manual verification.",
+  "wikidata_imdb_bridge_records": 2434,
+  "wikidata_country_records": 2428,
+  "wikidata_directors_added": 2363
+}

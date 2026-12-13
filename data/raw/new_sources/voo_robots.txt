@@ -1,0 +1,6 @@
+User-agent: Twitterbot
+Disallow: *
+Allow: */image_transform.php/*
+
+User-agent: *
+Disallow: /

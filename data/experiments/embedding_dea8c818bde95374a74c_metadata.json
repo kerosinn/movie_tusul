@@ -1,0 +1,9 @@
+{
+  "model_id": "intfloat/multilingual-e5-base",
+  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "corpus_sha256": "a87dba76990323bff3cc5f5428edf36ff4703023aad2f6ef6ef6ba6e8b931c08",
+  "movies": 3734,
+  "dimension": 768,
+  "max_sequence_length": 512,
+  "device": "cuda:0"
+}

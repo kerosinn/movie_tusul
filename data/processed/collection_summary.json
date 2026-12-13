@@ -1,0 +1,17 @@
+{
+  "retrieved_at": "2026-11-05T14:00:55.347746+00:00",
+  "kinosan": {
+    "index_records": 942,
+    "pages": 27,
+    "index_ended_on_empty_page": true,
+    "details_limit": 2000
+  },
+  "kinosan_detail_rows": 942,
+  "looktv_catalog_rows": 4373,
+  "errors": [],
+  "univision_direct": "unavailable: public movie-san returns app shell; no catalogue obtained",
+  "license": "No open reuse license confirmed. Local research snapshot only; publication rights require confirmation.",
+  "looktv_discovered_categories_succeeded": 73,
+  "looktv_unavailable_category": "LOOKTV_BOX_FOREIGN_MOST_VIEWED: INVALID_PAGE_ID",
+  "wowkino_bulk": "403 Forbidden"
+}

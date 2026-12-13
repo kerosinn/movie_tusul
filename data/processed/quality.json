@@ -1,0 +1,48 @@
+{
+  "index_records": 942,
+  "kinosan_details": 942,
+  "looktv_catalog_entries": 4373,
+  "looktv_movies": 3686,
+  "looktv_series": 687,
+  "final_movie_rows": 942,
+  "exact_candidate_matched_movies": 109,
+  "ready_with_year_genre_overview": 145,
+  "ready_for_overview_text_similarity": 859,
+  "looktv_mongolian_category_or_package_movies": 227,
+  "unmatched_mongolia_package_movies": 142,
+  "manual_review_rows": 16,
+  "missing_by_field": {
+    "title": 0,
+    "year": 3,
+    "genres": 797,
+    "overview": 0,
+    "director": 193,
+    "cast": 101,
+    "poster_url": 17
+  },
+  "duplicate_movie_ids": 0,
+  "duplicate_normalized_title_year_groups": [
+    {
+      "title_key": "бяцханчөтгөрийнхүсэл",
+      "year": "2021",
+      "count": 2
+    },
+    {
+      "title_key": "амжихуухайраа",
+      "year": "2013",
+      "count": 2
+    }
+  ],
+  "year_min": 1936,
+  "year_max": 2026,
+  "real_user_ratings": 0,
+  "limitations": [
+    "Exact title/year matches are candidates, not manual identity verification.",
+    "LookTV package membership is not independent proof of production country.",
+    "Univision contentProvider label in LookTV is not proof of current Univision availability.",
+    "Unlisted platform availability remains unknown.",
+    "No open redistribution license confirmed.",
+    "Catalogue availability is an observation, not playback entitlement.",
+    "Kinosan aggregate zero ratings retained raw; do not interpret as a user dislike."
+  ]
+}

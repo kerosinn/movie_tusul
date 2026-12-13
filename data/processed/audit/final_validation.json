@@ -1,0 +1,82 @@
+{
+  "checks": [
+    {
+      "check": "Every original movie has exactly one audited record",
+      "passed": true
+    },
+    {
+      "check": "Every original movie has exactly one row audit",
+      "passed": true
+    },
+    {
+      "check": "Every LookTV movie detail request has an explicit result",
+      "passed": true
+    },
+    {
+      "check": "Raw descriptions preserved",
+      "passed": true
+    },
+    {
+      "check": "Cursed wrong plot repaired with primary source",
+      "passed": true
+    },
+    {
+      "check": "Coach Carter retains IMDb sports genre",
+      "passed": true
+    },
+    {
+      "check": "Baavgai alias identity keeps separate local/original years",
+      "passed": true
+    },
+    {
+      "check": "No held record leaks into screened recommendation CSV",
+      "passed": true
+    },
+    {
+      "check": "Every audit row has source URL evidence",
+      "passed": true
+    },
+    {
+      "check": "IMDb missing aggregates not converted into zero",
+      "passed": true
+    },
+    {
+      "check": "Video detail fetch errors remain explicit",
+      "passed": true
+    },
+    {
+      "check": "Classification-only rows have source age attribution",
+      "passed": true
+    },
+    {
+      "check": "No fabricated plot or plot-training inclusion for classification-only rows",
+      "passed": true
+    },
+    {
+      "check": "Earlier assistant paraphrase removed from active Cursed text",
+      "passed": true
+    },
+    {
+      "check": "Archive-filled descriptions have usable text and primary attribution",
+      "passed": true
+    },
+    {
+      "check": "Multipart archive synopsis is held for scope review",
+      "passed": true
+    },
+    {
+      "check": "Best-available primary plots retain explicit source URLs",
+      "passed": true
+    },
+    {
+      "check": "Audited SQLite integrity passes",
+      "passed": true
+    },
+    {
+      "check": "SQLite screened view reconciles",
+      "passed": true
+    }
+  ],
+  "passed": 19,
+  "scope": "Structural/source reconciliation; not universal independent plot truth verification."
+}

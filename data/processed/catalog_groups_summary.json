@@ -1,0 +1,9 @@
+{
+  "groups": {
+    "foreign": 2779,
+    "mongolian": 1056,
+    "unknown": 677
+  },
+  "classification": "Source catalogue groups plus Wikidata country statements; see per-record status.",
+  "imdb_matched_candidates": 2493
+}

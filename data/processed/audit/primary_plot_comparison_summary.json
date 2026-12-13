@@ -1,0 +1,9 @@
+{
+  "matched_canonical_records": 62,
+  "pairs": 62,
+  "status": {
+    "same_standardized_text": 31,
+    "different_wording_requires_content_review": 31
+  },
+  "note": "Text overlap is a lexical measure, not a semantic confidence score. Different wording is not automatically an error."
+}

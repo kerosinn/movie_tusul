@@ -1,0 +1,10 @@
+{
+  "checked_catalog": "master_movies_audited.csv",
+  "same_looktv_asset_groups": 0,
+  "same_looktv_asset_canonical_rows": 0,
+  "same_imdb_id_candidate_groups": 0,
+  "same_imdb_id_candidate_rows": 0,
+  "same_normalized_title_groups": 49,
+  "same_title_rows": 99,
+  "caution": "Repeated IMDb IDs are candidate links and may expose wrong matching; different years may be remakes, not duplicates."
+}

@@ -1,0 +1,440 @@
+[
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_ADAC",
+    "label": "Адал явдалт, Тулаант",
+    "reported_total": 304,
+    "received": 304
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_DRAROM",
+    "label": "Драма, Романтик",
+    "reported_total": 538,
+    "received": 538
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_COMEDY",
+    "label": "Инээдмийн",
+    "reported_total": 189,
+    "received": 189
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_TRILLER",
+    "label": "Нууцлаг, Триллер",
+    "reported_total": 98,
+    "received": 98
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_SCIFA",
+    "label": "Sci-Fi, Зөгнөлт",
+    "reported_total": 109,
+    "received": 109
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_FAMILY",
+    "label": "Гэр бүлийн",
+    "reported_total": 101,
+    "received": 101
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_BIOHISTORY",
+    "label": "Түүхэн, Баримтат",
+    "reported_total": 58,
+    "received": 58
+  },
+  {
+    "category": "HOME_FILTER_NOMORE_CRIME",
+    "label": "Гэмт хэрэг",
+    "reported_total": 157,
+    "received": 157
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_NOMORE_HORRROR",
+    "label": "Аймшгийн",
+    "reported_total": 90,
+    "received": 90
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_ADULT",
+    "label": "Насанд хүрэгчдийн",
+    "reported_total": 168,
+    "received": 168
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_ENTER",
+    "label": "Энтертайнмент",
+    "reported_total": 134,
+    "received": 134
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_CARTOON",
+    "label": "Хүүхэлдэй",
+    "reported_total": 87,
+    "received": 87
+  },
+  {
+    "category": "LOOKTV_HOME_FILTER_ANIMATION",
+    "label": "Анимэйшн",
+    "reported_total": 24,
+    "received": 24
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_ANIME",
+    "label": "Анимэ",
+    "reported_total": 38,
+    "received": 38
+  },
+  {
+    "category": "LOOKTV_HOME_NOMADIA",
+    "label": "Nomadia Originals",
+    "reported_total": 84,
+    "received": 84
+  },
+  {
+    "category": "LOOKTV_HOME_RECENTLYADDED",
+    "label": "Recently added",
+    "reported_total": 29,
+    "received": 29
+  },
+  {
+    "category": "LOOKTV_BOX_MONGOLIAN",
+    "label": "BOX Монгол",
+    "reported_total": 120,
+    "received": 120
+  },
+  {
+    "category": "LOOKTV_BOX_MONGOLHD",
+    "label": "Монгол HD төслийн кинонууд",
+    "reported_total": 38,
+    "received": 38
+  },
+  {
+    "category": "LOOKTV_BOX_NOMADIA",
+    "label": "Nomadia Pictures - Онцлох кино",
+    "reported_total": 53,
+    "received": 53
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER",
+    "label": "BOX FILTER",
+    "reported_total": 15,
+    "received": 15
+  },
+  {
+    "category": "LOOKTV_BOX_RECENTLY_ADDED",
+    "label": "Шинээр нэмэгдсэн",
+    "reported_total": 29,
+    "received": 29
+  },
+  {
+    "category": "LOOKTV_BOX_MOST_VIEWED",
+    "label": "Их үзэлттэй",
+    "reported_total": 24,
+    "received": 24
+  },
+  {
+    "category": "LOOKTV_TVOD_HOTTEA",
+    "label": "Cozy Autumn Vibes",
+    "reported_total": 22,
+    "received": 22
+  },
+  {
+    "category": "LOOKTV_BOX_ADULT",
+    "label": "Насанд хүрэгчдийн",
+    "reported_total": 193,
+    "received": 193
+  },
+  {
+    "category": "LOOKTV_BOX_MONGOLIAN",
+    "label": "Монгол",
+    "reported_total": 120,
+    "received": 120
+  },
+  {
+    "category": "LOOKTV_BOX_ASIAN",
+    "label": "Ази",
+    "reported_total": 112,
+    "received": 112
+  },
+  {
+    "category": "LOOKTV_BOX_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 349,
+    "received": 349
+  },
+  {
+    "category": "LOOKTV_BOX_CARTOON",
+    "label": "LookKids",
+    "reported_total": 336,
+    "received": 336
+  },
+  {
+    "category": "LOOKTV_BOX_ENTERTAINMENT",
+    "label": "Энтертайнмент, ТВ шоу",
+    "reported_total": 23,
+    "received": 23
+  },
+  {
+    "category": "LOOKTV_BOX_ADAC",
+    "label": "3,2,1…Action!",
+    "reported_total": 12,
+    "received": 12
+  },
+  {
+    "category": "LOOKTV_BOX_COMEDY",
+    "label": "Look Comedy Club",
+    "reported_total": 13,
+    "received": 13
+  },
+  {
+    "category": "LOOKTV_BOX_DRRO",
+    "label": "LoveTV",
+    "reported_total": 12,
+    "received": 12
+  },
+  {
+    "category": "LOOKTV_BOX_CRIME",
+    "label": "Хэргийн мөрөөр",
+    "reported_total": 13,
+    "received": 13
+  },
+  {
+    "category": "LOOKTV_BOX_MYTH",
+    "label": "Төсөөлшгүй төгсгөлтэй",
+    "reported_total": 13,
+    "received": 13
+  },
+  {
+    "category": "LOOKTV_BOX_HORR",
+    "label": "Аймшгийн",
+    "reported_total": 13,
+    "received": 13
+  },
+  {
+    "category": "LOOKTV_BOX_SCIFA",
+    "label": "Sci-Fi, Зөгнөлт\t \t",
+    "reported_total": 13,
+    "received": 13
+  },
+  {
+    "category": "LOOKTV_BOX_BIOHI",
+    "label": "Lookmentary",
+    "reported_total": 49,
+    "received": 49
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_ADAC",
+    "label": "Адал явдалт, Тулаант",
+    "reported_total": 414,
+    "received": 414
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_COMEDY",
+    "label": "Инээдмийн",
+    "reported_total": 310,
+    "received": 310
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_DRRO",
+    "label": "Драма, Романтик",
+    "reported_total": 355,
+    "received": 355
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_HORR",
+    "label": "Аймшгийн",
+    "reported_total": 168,
+    "received": 168
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_BIOHI",
+    "label": "Намтарчилсан, Түүхэн",
+    "reported_total": 43,
+    "received": 43
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_CRIME",
+    "label": "Гэмт хэрэг",
+    "reported_total": 102,
+    "received": 102
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_ADULT",
+    "label": "Насанд хүрэгчдийн",
+    "reported_total": 236,
+    "received": 236
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_SCIFA",
+    "label": "Sci-Fi, Зөгнөлт",
+    "reported_total": 108,
+    "received": 108
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_MYTH",
+    "label": "Нууцлаг, Триллер",
+    "reported_total": 79,
+    "received": 79
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_MONGOLHD",
+    "label": "Монгол HD төслийн кинонууд",
+    "reported_total": 38,
+    "received": 38
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_CARTOON",
+    "label": "Хүүхэлдэй",
+    "reported_total": 199,
+    "received": 199
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_ANIMATION",
+    "label": "Анимэйшн",
+    "reported_total": 133,
+    "received": 133
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_FAMILY",
+    "label": "Гэр бүлийн",
+    "reported_total": 119,
+    "received": 119
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_ENTER",
+    "label": "Энтертайнмент",
+    "reported_total": 26,
+    "received": 26
+  },
+  {
+    "category": "LOOKTV_BOX_FILTER_DOC",
+    "label": "Баримтат",
+    "reported_total": 10,
+    "received": 10
+  },
+  {
+    "category": "LOOKTV_BOX_ADAC_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_COMEDY_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_DRRO_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_CRIME_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_MYTH_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_HORR_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_SCIFA_MORE",
+    "label": "more",
+    "reported_total": 2,
+    "received": 2
+  },
+  {
+    "category": "LOOKTV_BOX_ADAC_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 334,
+    "received": 334
+  },
+  {
+    "category": "LOOKTV_BOX_ADAC_ASIAN",
+    "label": "Ази",
+    "reported_total": 41,
+    "received": 41
+  },
+  {
+    "category": "LOOKTV_BOX_COMEDY_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 255,
+    "received": 255
+  },
+  {
+    "category": "LOOKTV_BOX_COMEDY_ASIAN",
+    "label": "Ази",
+    "reported_total": 66,
+    "received": 66
+  },
+  {
+    "category": "LOOKTV_BOX_DRRO_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 269,
+    "received": 269
+  },
+  {
+    "category": "LOOKTV_BOX_DRRO_ASIAN",
+    "label": "Ази",
+    "reported_total": 71,
+    "received": 71
+  },
+  {
+    "category": "LOOKTV_BOX_CRIME_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 67,
+    "received": 67
+  },
+  {
+    "category": "LOOKTV_BOX_CRIME_ASIAN",
+    "label": "Ази",
+    "reported_total": 30,
+    "received": 30
+  },
+  {
+    "category": "LOOKTV_BOX_MYTH_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 55,
+    "received": 55
+  },
+  {
+    "category": "LOOKTV_BOX_MYTH_ASIAN",
+    "label": "Ази",
+    "reported_total": 11,
+    "received": 11
+  },
+  {
+    "category": "LOOKTV_BOX_HORR_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 121,
+    "received": 121
+  },
+  {
+    "category": "LOOKTV_BOX_HORR_ASIAN",
+    "label": "Ази",
+    "reported_total": 30,
+    "received": 30
+  },
+  {
+    "category": "LOOKTV_BOX_SCIFA_HOLLYWOOD",
+    "label": "Холливуд",
+    "reported_total": 97,
+    "received": 97
+  },
+  {
+    "category": "LOOKTV_BOX_SCIFA_ASIAN",
+    "label": "Ази",
+    "reported_total": 4,
+    "received": 4
+  }
+]

@@ -1,0 +1,35 @@
+﻿query_id,movie_id,query,title,relevance,source
+q001,looktv:174919,Ахлах сургуулийн хайр дурлалын кино үзмээр байна,A Cinderella Story: Once Upon a Song,2,ai_reviewed_catalog_plot
+q002,kinosan:1279,ahlah surguuliin hair durlaliin kino uzmeer baina,Надад итгээч,1,ai_reviewed_catalog_plot
+q002,kinosan:1475,ahlah surguuliin hair durlaliin kino uzmeer baina,Дурласны маргааш,1,ai_reviewed_catalog_plot
+q002,kinosan:1608,ahlah surguuliin hair durlaliin kino uzmeer baina,Дурлал сүйтгэгч,0,ai_reviewed_catalog_plot
+q002,kinosan:289,ahlah surguuliin hair durlaliin kino uzmeer baina,Дурлалын сум,1,ai_reviewed_catalog_plot
+q002,looktv:469907,ahlah surguuliin hair durlaliin kino uzmeer baina,That Time I Got Reincarnated as a Slime The Movie: Tears of the Azure Sea,0,ai_reviewed_catalog_plot
+q002,looktv:57133,ahlah surguuliin hair durlaliin kino uzmeer baina,The Nightmare Before Christmas,0,ai_reviewed_catalog_plot
+q003,kinosan:1937,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,Үүлэн хээтэй орчлон,0,ai_reviewed_catalog_plot
+q003,kinosan:269,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,Маск,0,ai_reviewed_catalog_plot
+q003,kinosan:2785,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,Давааны цаана даваа,0,ai_reviewed_catalog_plot
+q003,looktv:72465,Спортоор хичээллэж бэрхшээлээ даван амжилтад хүрдэг урам өгсөн кино,Ардын элч,0,ai_reviewed_catalog_plot
+q004,kinosan:2630,Инээдмийн монгол кино үзмээр байна,Гулгаа,2,ai_reviewed_catalog_plot
+q004,kinosan:2810,Инээдмийн монгол кино үзмээр байна,Хөхөө гэрлэх дөхлөө,2,ai_reviewed_catalog_plot
+q004,looktv:385296,Инээдмийн монгол кино үзмээр байна,Сүүлчийн монита,2,ai_reviewed_catalog_plot
+q004,looktv:453996,Инээдмийн монгол кино үзмээр байна,Моралаш- Сургуулийн паян,1,ai_reviewed_catalog_plot
+q005,looktv:155670,Гэр бүлээрээ үзэх адал явдалтай кино,The Swan Princess: Far Longer Than Forever,2,ai_reviewed_catalog_plot
+q005,looktv:162487,Гэр бүлээрээ үзэх адал явдалтай кино,Paw Patrol: The Mighty Movie,2,ai_reviewed_catalog_plot
+q005,looktv:175030,Гэр бүлээрээ үзэх адал явдалтай кино,The Many Adventures of Winnie Pooh,2,ai_reviewed_catalog_plot
+q005,looktv:228996,Гэр бүлээрээ үзэх адал явдалтай кино,Garfield: A Tail of Two Kitties,2,ai_reviewed_catalog_plot
+q005,looktv:290996,Гэр бүлээрээ үзэх адал явдалтай кино,The Angry Birds Movie,2,ai_reviewed_catalog_plot
+q006,looktv:221804,Нууц тайлж гэмт хэрэг мөрддөг кино,The Bonfire of the Vanities,1,ai_reviewed_catalog_plot
+q006,looktv:458760,Нууц тайлж гэмт хэрэг мөрддөг кино,Fury in the Shadows,1,ai_reviewed_catalog_plot
+q006,looktv:518160,Нууц тайлж гэмт хэрэг мөрддөг кино,The Eyes,2,ai_reviewed_catalog_plot
+q006,looktv:69946,Нууц тайлж гэмт хэрэг мөрддөг кино,We Steal Secrets,1,ai_reviewed_catalog_plot
+q007,kinosan:1962,Түүхэн үйл явдалтай монгол драм кино,Бүхнээс дээгүүр,0,ai_reviewed_catalog_plot
+q007,kinosan:2272,Түүхэн үйл явдалтай монгол драм кино,Цогт тайж,2,ai_reviewed_catalog_plot
+q007,kinosan:2467,Түүхэн үйл явдалтай монгол драм кино,Чи өөрөө хайр,0,ai_reviewed_catalog_plot
+q007,looktv:305796,Түүхэн үйл явдалтай монгол драм кино,БНМАУ,1,ai_reviewed_catalog_plot
+q007,looktv:517107,Түүхэн үйл явдалтай монгол драм кино,Шувууд буцаагүй намар,0,ai_reviewed_catalog_plot
+q008,looktv:57849,Нөхөрлөлийн тухай гадаад кино,Fantasy Island,0,ai_reviewed_catalog_plot
+q008,looktv:66302,Нөхөрлөлийн тухай гадаад кино,"As Above, So Below",0,ai_reviewed_catalog_plot
+q008,looktv:69703,Нөхөрлөлийн тухай гадаад кино,Hart to Hart: Crimes of the Hart,0,ai_reviewed_catalog_plot
+q008,looktv:69962,Нөхөрлөлийн тухай гадаад кино,Young Sherlock Holmes,2,ai_reviewed_catalog_plot
+q008,looktv:73769,Нөхөрлөлийн тухай гадаад кино,Cats and Dogs: The Revenge of Kitty Galore,1,ai_reviewed_catalog_plot
